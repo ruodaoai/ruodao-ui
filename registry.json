@@ -1,0 +1,1647 @@
+{
+  "version": 1,
+  "primitives": {
+    "button": [
+      "按钮",
+      "开始使用",
+      ""
+    ],
+    "input": [
+      "输入框",
+      "项目名称",
+      "输入项目名称"
+    ],
+    "select": [
+      "下拉选择",
+      "工作空间",
+      "产品组,运营组,研发组"
+    ],
+    "switch": [
+      "开关",
+      "开启消息提醒",
+      ""
+    ],
+    "checkbox": [
+      "复选框",
+      "记住我的选择",
+      ""
+    ],
+    "slider": [
+      "滑块",
+      "界面亮度",
+      "65"
+    ],
+    "tabs": [
+      "选项卡",
+      "概览,动态,文件",
+      ""
+    ],
+    "badge": [
+      "徽标",
+      "进行中",
+      ""
+    ],
+    "avatar": [
+      "头像",
+      "陈晓",
+      "产品设计师"
+    ],
+    "progress": [
+      "进度条",
+      "项目进度",
+      "72"
+    ],
+    "alert": [
+      "提示条",
+      "保存成功",
+      "所有更改已保存至本地。"
+    ],
+    "card": [
+      "信息卡片",
+      "工作空间",
+      "集中管理团队的文件、成员和访问权限。"
+    ],
+    "accordion": [
+      "折叠面板",
+      "如何开始搭建？",
+      "选择预设或拖入组件，在属性栏修改内容。"
+    ],
+    "pagination": [
+      "分页",
+      "页码",
+      "5"
+    ]
+  },
+  "sections": {
+    "insight": [
+      "BI 分析",
+      "经营分析",
+      "本月销售额,活跃用户,订单数,转化率"
+    ],
+    "deals": [
+      "CRM 商机",
+      "销售管道",
+      "需求确认,方案沟通,商务谈判,赢单"
+    ],
+    "mall": [
+      "多商户商城",
+      "好物，来自每一家",
+      "品牌直营,独立商家,企业采购"
+    ],
+    "console": [
+      "系统管理",
+      "用户管理",
+      "管理员,运营,访客"
+    ],
+    "journal": [
+      "博客文章",
+      "沿着海岸线，走向那座灯塔",
+      "在大西洋的尽头，记录光、风和一座孤独的灯塔。"
+    ],
+    "nav": [
+      "顶部导航",
+      "Nova",
+      "产品,解决方案,资源,关于我们"
+    ],
+    "hero": [
+      "首屏横幅",
+      "创造无限可能",
+      "从想法到产品，让团队的每一步更高效。"
+    ],
+    "features": [
+      "特色服务",
+      "产品亮点",
+      "多端适配,团队协作,安全可靠"
+    ],
+    "stats": [
+      "指标卡",
+      "经营概览",
+      "销售额,订单数,客户数,转化率"
+    ],
+    "reports": [
+      "数据图表",
+      "营收趋势",
+      "渠道分布"
+    ],
+    "table": [
+      "数据表格",
+      "最近订单",
+      "订单编号,商品名称,订单金额,状态"
+    ],
+    "goods": [
+      "商品陈列",
+      "精选商品",
+      "chair,sofa,lamp,cushion"
+    ],
+    "article": [
+      "资讯列表",
+      "编辑推荐",
+      "lake,road,forest"
+    ],
+    "contact": [
+      "联系表单",
+      "联系我们",
+      "留下邮箱，我们将与你联系。"
+    ],
+    "footer": [
+      "页脚",
+      "Nova Studio",
+      "用心创造美好体验"
+    ],
+    "dashboard": [
+      "管理工作台",
+      "经营概览",
+      "销售额,订单数,客户数,转化率"
+    ],
+    "chat": [
+      "智能对话",
+      "今天想做点什么？",
+      "总结文档,帮我写作,生成创意"
+    ],
+    "cover": [
+      "图文封面",
+      "山海之间",
+      "发现值得收藏的旅行故事。"
+    ],
+    "story": [
+      "门户焦点",
+      "城市的另一面",
+      "一座城市，两种生活方式。"
+    ],
+    "products": [
+      "商品详情",
+      "运动系列",
+      "舒适与功能的完美平衡。"
+    ],
+    "booking": [
+      "预约服务",
+      "预订服务",
+      "选择到店日期"
+    ],
+    "plans": [
+      "订阅定价",
+      "选择适合你的方案",
+      "个人版,专业版,团队版"
+    ],
+    "board": [
+      "任务看板",
+      "产品迭代",
+      "待处理,进行中,已完成"
+    ],
+    "login": [
+      "登录表单",
+      "欢迎回来",
+      "使用工作邮箱继续"
+    ],
+    "community": [
+      "社区动态",
+      "发现",
+      "分享新鲜事"
+    ]
+  },
+  "images": [
+    "audio",
+    "coast",
+    "camera",
+    "speaker",
+    "latte",
+    "chair",
+    "lamp",
+    "sofa",
+    "cushion",
+    "lake",
+    "hill",
+    "city",
+    "team",
+    "office",
+    "trip",
+    "food",
+    "fashion",
+    "gym",
+    "coffee",
+    "laptop",
+    "night",
+    "house",
+    "shoe",
+    "road",
+    "forest"
+  ],
+  "templates": [
+    {
+      "id": "PC-001",
+      "device": "PC",
+      "name": "Orbit · 科技产品官网",
+      "category": "企业官网",
+      "style": "暗色科技",
+      "tags": "SaaS 科技 星空 紫色 渐变 落地页 landing page 开发者",
+      "theme": "orbit",
+      "brand": "Orbit",
+      "accent": "#8360ff",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "Orbit",
+          "text": "Product,Solutions,Developers,Pricing",
+          "action": ""
+        },
+        {
+          "kind": "hero",
+          "title": "Build beyond limits.",
+          "text": "The intelligent workspace to build, launch, and scale your next big idea.",
+          "action": "Get started",
+          "image": "night"
+        },
+        {
+          "kind": "features",
+          "title": "One platform, endless possibilities",
+          "text": "Develop faster,Deploy globally,Scale securely",
+          "action": ""
+        },
+        {
+          "kind": "plans",
+          "title": "Plans for everyone",
+          "text": "Starter,Pro,Enterprise",
+          "action": ""
+        },
+        {
+          "kind": "footer",
+          "title": "Orbit",
+          "text": "Built for creators",
+          "action": ""
+        }
+      ]
+    },
+    {
+      "id": "M-001",
+      "device": "M",
+      "name": "Orbit · 科技产品官网",
+      "category": "企业官网",
+      "style": "暗色科技",
+      "tags": "SaaS 科技 星空 紫色 渐变 落地页 landing page 开发者",
+      "theme": "orbit",
+      "brand": "Orbit",
+      "accent": "#8360ff",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "Orbit",
+          "text": "Product,Solutions,Developers,Pricing",
+          "action": ""
+        },
+        {
+          "kind": "hero",
+          "title": "Build beyond limits.",
+          "text": "The intelligent workspace to build, launch, and scale your next big idea.",
+          "action": "Get started",
+          "image": "night"
+        },
+        {
+          "kind": "features",
+          "title": "One platform, endless possibilities",
+          "text": "Develop faster,Deploy globally,Scale securely",
+          "action": ""
+        },
+        {
+          "kind": "plans",
+          "title": "Plans for everyone",
+          "text": "Starter,Pro,Enterprise",
+          "action": ""
+        },
+        {
+          "kind": "footer",
+          "title": "Orbit",
+          "text": "Built for creators",
+          "action": ""
+        }
+      ]
+    },
+    {
+      "id": "PC-002",
+      "device": "PC",
+      "name": "FlowDesk · 数据工作台",
+      "category": "管理后台",
+      "style": "简约浅色",
+      "tags": "ERP 后台管理 数据看板 销售 蓝色 仪表盘 统计 进销存 dashboard",
+      "theme": "flow",
+      "brand": "FlowDesk",
+      "accent": "#375eff",
+      "blocks": [
+        {
+          "kind": "dashboard",
+          "title": "数据概览",
+          "text": "总销售额,订单总数,新增客户,转化率",
+          "action": ""
+        },
+        {
+          "kind": "reports",
+          "title": "销售趋势",
+          "text": "销售渠道",
+          "action": ""
+        },
+        {
+          "kind": "table",
+          "title": "最近订单",
+          "text": "订单编号,商品名称,订单金额,状态",
+          "action": ""
+        }
+      ]
+    },
+    {
+      "id": "M-002",
+      "device": "M",
+      "name": "FlowDesk · 数据工作台",
+      "category": "管理后台",
+      "style": "简约浅色",
+      "tags": "ERP 后台管理 数据看板 销售 蓝色 仪表盘 统计 进销存 dashboard",
+      "theme": "flow",
+      "brand": "FlowDesk",
+      "accent": "#375eff",
+      "blocks": [
+        {
+          "kind": "dashboard",
+          "title": "数据概览",
+          "text": "总销售额,订单总数,新增客户,转化率",
+          "action": ""
+        },
+        {
+          "kind": "reports",
+          "title": "销售趋势",
+          "text": "销售渠道",
+          "action": ""
+        },
+        {
+          "kind": "table",
+          "title": "最近订单",
+          "text": "订单编号,商品名称,订单金额,状态",
+          "action": ""
+        }
+      ]
+    },
+    {
+      "id": "PC-003",
+      "device": "PC",
+      "name": "Forma · 家居商城",
+      "category": "电商零售",
+      "style": "自然极简",
+      "tags": "家具 暖色 生活方式 购物 商城 品牌 零售 shop",
+      "theme": "forma",
+      "brand": "Forma",
+      "accent": "#493d32",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "Forma",
+          "text": "Shop,Collections,About,Journal",
+          "action": ""
+        },
+        {
+          "kind": "hero",
+          "title": "Designed for\nslow living.",
+          "text": "Thoughtful furniture for everyday moments.",
+          "action": "Shop collection",
+          "image": "chair"
+        },
+        {
+          "kind": "goods",
+          "title": "New arrivals",
+          "text": "chair,sofa,lamp,cushion",
+          "action": ""
+        },
+        {
+          "kind": "footer",
+          "title": "Forma",
+          "text": "Objects for everyday living",
+          "action": ""
+        }
+      ]
+    },
+    {
+      "id": "M-003",
+      "device": "M",
+      "name": "Forma · 家居商城",
+      "category": "电商零售",
+      "style": "自然极简",
+      "tags": "家具 暖色 生活方式 购物 商城 品牌 零售 shop",
+      "theme": "forma",
+      "brand": "Forma",
+      "accent": "#493d32",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "Forma",
+          "text": "Shop,Collections,About,Journal",
+          "action": ""
+        },
+        {
+          "kind": "hero",
+          "title": "Designed for\nslow living.",
+          "text": "Thoughtful furniture for everyday moments.",
+          "action": "Shop collection",
+          "image": "chair"
+        },
+        {
+          "kind": "goods",
+          "title": "New arrivals",
+          "text": "chair,sofa,lamp,cushion",
+          "action": ""
+        },
+        {
+          "kind": "footer",
+          "title": "Forma",
+          "text": "Objects for everyday living",
+          "action": ""
+        }
+      ]
+    },
+    {
+      "id": "PC-004",
+      "device": "PC",
+      "name": "山屿 · 旅行门户",
+      "category": "内容门户",
+      "style": "清新自然",
+      "tags": "户外 山野 摄影 旅游 攻略 杂志 文旅 内容",
+      "theme": "travel",
+      "brand": "山屿",
+      "accent": "#216859",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "山屿",
+          "text": "探索目的地,旅行灵感,精选路线,旅行日志",
+          "action": ""
+        },
+        {
+          "kind": "cover",
+          "title": "山野之间，自在出发",
+          "text": "在雪山、湖泊与森林里，找到你的下一场旅行。",
+          "action": "探索目的地",
+          "image": "lake"
+        },
+        {
+          "kind": "article",
+          "title": "当季旅行灵感",
+          "text": "trip,hill,road",
+          "action": ""
+        },
+        {
+          "kind": "booking",
+          "title": "预订旅行咨询",
+          "text": "选择到店日期",
+          "action": ""
+        }
+      ]
+    },
+    {
+      "id": "M-004",
+      "device": "M",
+      "name": "山屿 · 旅行门户",
+      "category": "内容门户",
+      "style": "清新自然",
+      "tags": "户外 山野 摄影 旅游 攻略 杂志 文旅 内容",
+      "theme": "travel",
+      "brand": "山屿",
+      "accent": "#216859",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "山屿",
+          "text": "探索目的地,旅行灵感,精选路线,旅行日志",
+          "action": ""
+        },
+        {
+          "kind": "cover",
+          "title": "山野之间，自在出发",
+          "text": "在雪山、湖泊与森林里，找到你的下一场旅行。",
+          "action": "探索目的地",
+          "image": "lake"
+        },
+        {
+          "kind": "article",
+          "title": "当季旅行灵感",
+          "text": "trip,hill,road",
+          "action": ""
+        },
+        {
+          "kind": "booking",
+          "title": "预订旅行咨询",
+          "text": "选择到店日期",
+          "action": ""
+        }
+      ]
+    },
+    {
+      "id": "PC-005",
+      "device": "PC",
+      "name": "Muse · AI 对话助手",
+      "category": "AI 应用",
+      "style": "柔和渐变",
+      "tags": "AI 聊天 人工智能 多模态 智能体 对话 大模型 Chatbot",
+      "theme": "muse",
+      "brand": "Muse AI",
+      "accent": "#7958ee",
+      "blocks": [
+        {
+          "kind": "chat",
+          "title": "今天，想一起创造什么？",
+          "text": "灵感创作,总结文档,编写代码,分析数据",
+          "action": ""
+        }
+      ]
+    },
+    {
+      "id": "M-005",
+      "device": "M",
+      "name": "Muse · AI 对话助手",
+      "category": "AI 应用",
+      "style": "柔和渐变",
+      "tags": "AI 聊天 人工智能 多模态 智能体 对话 大模型 Chatbot",
+      "theme": "muse",
+      "brand": "Muse AI",
+      "accent": "#7958ee",
+      "blocks": [
+        {
+          "kind": "chat",
+          "title": "今天，想一起创造什么？",
+          "text": "灵感创作,总结文档,编写代码,分析数据",
+          "action": ""
+        }
+      ]
+    },
+    {
+      "id": "PC-006",
+      "device": "PC",
+      "name": "Vanta · 设计工作室",
+      "category": "个人作品",
+      "style": "视觉海报",
+      "tags": "设计师 portfolio 作品集 创意 平面 字体 排版 时尚 个人 黑白",
+      "theme": "studio",
+      "brand": "VANTA®",
+      "accent": "#202020",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "VANTA®",
+          "text": "Work,Studio,Contact",
+          "action": ""
+        },
+        {
+          "kind": "cover",
+          "title": "Independent\nDesign Studio.",
+          "text": "Branding, digital experiences & art direction.",
+          "action": "View work",
+          "image": "fashion"
+        },
+        {
+          "kind": "article",
+          "title": "Selected work",
+          "text": "shoe,office,city",
+          "action": ""
+        },
+        {
+          "kind": "footer",
+          "title": "VANTA®",
+          "text": "Available for collaborations",
+          "action": ""
+        }
+      ]
+    },
+    {
+      "id": "M-006",
+      "device": "M",
+      "name": "Vanta · 设计工作室",
+      "category": "个人作品",
+      "style": "视觉海报",
+      "tags": "设计师 portfolio 作品集 创意 平面 字体 排版 时尚 个人 黑白",
+      "theme": "studio",
+      "brand": "VANTA®",
+      "accent": "#202020",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "VANTA®",
+          "text": "Work,Studio,Contact",
+          "action": ""
+        },
+        {
+          "kind": "cover",
+          "title": "Independent\nDesign Studio.",
+          "text": "Branding, digital experiences & art direction.",
+          "action": "View work",
+          "image": "fashion"
+        },
+        {
+          "kind": "article",
+          "title": "Selected work",
+          "text": "shoe,office,city",
+          "action": ""
+        },
+        {
+          "kind": "footer",
+          "title": "VANTA®",
+          "text": "Available for collaborations",
+          "action": ""
+        }
+      ]
+    },
+    {
+      "id": "PC-007",
+      "device": "PC",
+      "name": "焦点 · CMS 新闻门户",
+      "category": "内容门户",
+      "style": "编辑排版",
+      "tags": "CMS 资讯 新闻 媒体 文章 杂志 头条 政务",
+      "theme": "news",
+      "brand": "焦点周刊",
+      "accent": "#d43b32",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "焦点周刊",
+          "text": "首页,城市,财经,商业,文化,专栏",
+          "action": ""
+        },
+        {
+          "kind": "story",
+          "title": "重新认识一座城市的天际线",
+          "text": "建筑 · 城市观察",
+          "action": "阅读报道",
+          "image": "city"
+        },
+        {
+          "kind": "article",
+          "title": "今日精选",
+          "text": "office,team,forest",
+          "action": ""
+        },
+        {
+          "kind": "footer",
+          "title": "焦点周刊",
+          "text": "有深度的城市观察",
+          "action": ""
+        }
+      ]
+    },
+    {
+      "id": "M-007",
+      "device": "M",
+      "name": "焦点 · CMS 新闻门户",
+      "category": "内容门户",
+      "style": "编辑排版",
+      "tags": "CMS 资讯 新闻 媒体 文章 杂志 头条 政务",
+      "theme": "news",
+      "brand": "焦点周刊",
+      "accent": "#d43b32",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "焦点周刊",
+          "text": "首页,城市,财经,商业,文化,专栏",
+          "action": ""
+        },
+        {
+          "kind": "story",
+          "title": "重新认识一座城市的天际线",
+          "text": "建筑 · 城市观察",
+          "action": "阅读报道",
+          "image": "city"
+        },
+        {
+          "kind": "article",
+          "title": "今日精选",
+          "text": "office,team,forest",
+          "action": ""
+        },
+        {
+          "kind": "footer",
+          "title": "焦点周刊",
+          "text": "有深度的城市观察",
+          "action": ""
+        }
+      ]
+    },
+    {
+      "id": "PC-008",
+      "device": "PC",
+      "name": "一刻 · 咖啡点单",
+      "category": "生活服务",
+      "style": "复古暖色",
+      "tags": "小程序 点餐 外卖 咖啡 门店 到店自取 餐饮 菜单 会员",
+      "theme": "cafe",
+      "brand": "一刻咖啡",
+      "accent": "#80442b",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "一刻咖啡",
+          "text": "门店,订单,会员中心",
+          "action": ""
+        },
+        {
+          "kind": "cover",
+          "title": "今日，来杯好咖啡",
+          "text": "手工烘焙 · 新鲜现磨",
+          "action": "立即点单",
+          "image": "coffee"
+        },
+        {
+          "kind": "goods",
+          "title": "人气推荐",
+          "text": "coffee,food,latte",
+          "action": ""
+        },
+        {
+          "kind": "booking",
+          "title": "预订到店自取",
+          "text": "选择到店日期",
+          "action": ""
+        }
+      ]
+    },
+    {
+      "id": "M-008",
+      "device": "M",
+      "name": "一刻 · 咖啡点单",
+      "category": "生活服务",
+      "style": "复古暖色",
+      "tags": "小程序 点餐 外卖 咖啡 门店 到店自取 餐饮 菜单 会员",
+      "theme": "cafe",
+      "brand": "一刻咖啡",
+      "accent": "#80442b",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "一刻咖啡",
+          "text": "门店,订单,会员中心",
+          "action": ""
+        },
+        {
+          "kind": "cover",
+          "title": "今日，来杯好咖啡",
+          "text": "手工烘焙 · 新鲜现磨",
+          "action": "立即点单",
+          "image": "coffee"
+        },
+        {
+          "kind": "goods",
+          "title": "人气推荐",
+          "text": "coffee,food,latte",
+          "action": ""
+        },
+        {
+          "kind": "booking",
+          "title": "预订到店自取",
+          "text": "选择到店日期",
+          "action": ""
+        }
+      ]
+    },
+    {
+      "id": "PC-009",
+      "device": "PC",
+      "name": "Arc · 运营分析",
+      "category": "管理后台",
+      "style": "深色数据",
+      "tags": "深色 暗色 绿色 金融 数据大屏 投资 资产 财务 ERP",
+      "theme": "arc",
+      "brand": "Arc Finance",
+      "accent": "#45dfae",
+      "blocks": [
+        {
+          "kind": "dashboard",
+          "title": "资产总览",
+          "text": "资产余额,本月收入,本月支出,投资收益率",
+          "action": ""
+        },
+        {
+          "kind": "reports",
+          "title": "资产走势",
+          "text": "投资组合",
+          "action": ""
+        },
+        {
+          "kind": "table",
+          "title": "交易记录",
+          "text": "流水号,项目,金额,状态",
+          "action": ""
+        }
+      ]
+    },
+    {
+      "id": "M-009",
+      "device": "M",
+      "name": "Arc · 运营分析",
+      "category": "管理后台",
+      "style": "深色数据",
+      "tags": "深色 暗色 绿色 金融 数据大屏 投资 资产 财务 ERP",
+      "theme": "arc",
+      "brand": "Arc Finance",
+      "accent": "#45dfae",
+      "blocks": [
+        {
+          "kind": "dashboard",
+          "title": "资产总览",
+          "text": "资产余额,本月收入,本月支出,投资收益率",
+          "action": ""
+        },
+        {
+          "kind": "reports",
+          "title": "资产走势",
+          "text": "投资组合",
+          "action": ""
+        },
+        {
+          "kind": "table",
+          "title": "交易记录",
+          "text": "流水号,项目,金额,状态",
+          "action": ""
+        }
+      ]
+    },
+    {
+      "id": "PC-010",
+      "device": "PC",
+      "name": "Sprint · 项目协作",
+      "category": "管理后台",
+      "style": "高效办公",
+      "tags": "任务 项目管理 协作 看板 进度 OA 办公 团队 kanban",
+      "theme": "sprint",
+      "brand": "Sprint",
+      "accent": "#6554e8",
+      "blocks": [
+        {
+          "kind": "board",
+          "title": "产品研发看板",
+          "text": "待处理,进行中,已完成",
+          "action": ""
+        },
+        {
+          "kind": "progress",
+          "title": "迭代进度",
+          "text": "62",
+          "action": ""
+        }
+      ]
+    },
+    {
+      "id": "M-010",
+      "device": "M",
+      "name": "Sprint · 项目协作",
+      "category": "管理后台",
+      "style": "高效办公",
+      "tags": "任务 项目管理 协作 看板 进度 OA 办公 团队 kanban",
+      "theme": "sprint",
+      "brand": "Sprint",
+      "accent": "#6554e8",
+      "blocks": [
+        {
+          "kind": "board",
+          "title": "产品研发看板",
+          "text": "待处理,进行中,已完成",
+          "action": ""
+        },
+        {
+          "kind": "progress",
+          "title": "迭代进度",
+          "text": "62",
+          "action": ""
+        }
+      ]
+    },
+    {
+      "id": "PC-011",
+      "device": "PC",
+      "name": "知行 · 在线课堂",
+      "category": "教育学习",
+      "style": "活力明亮",
+      "tags": "在线教育 学习 课程 培训 学校 校园 知识付费",
+      "theme": "learn",
+      "brand": "知行学堂",
+      "accent": "#2657d5",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "知行学堂",
+          "text": "发现课程,学习计划,我的课程",
+          "action": ""
+        },
+        {
+          "kind": "cover",
+          "title": "学点真正有用的。",
+          "text": "项目实战与专业导师，陪你掌握新技能。",
+          "action": "查看课程",
+          "image": "team"
+        },
+        {
+          "kind": "article",
+          "title": "热门课程",
+          "text": "laptop,office,team",
+          "action": ""
+        },
+        {
+          "kind": "plans",
+          "title": "学习会员",
+          "text": "体验版,进阶版,全站通",
+          "action": ""
+        }
+      ]
+    },
+    {
+      "id": "M-011",
+      "device": "M",
+      "name": "知行 · 在线课堂",
+      "category": "教育学习",
+      "style": "活力明亮",
+      "tags": "在线教育 学习 课程 培训 学校 校园 知识付费",
+      "theme": "learn",
+      "brand": "知行学堂",
+      "accent": "#2657d5",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "知行学堂",
+          "text": "发现课程,学习计划,我的课程",
+          "action": ""
+        },
+        {
+          "kind": "cover",
+          "title": "学点真正有用的。",
+          "text": "项目实战与专业导师，陪你掌握新技能。",
+          "action": "查看课程",
+          "image": "team"
+        },
+        {
+          "kind": "article",
+          "title": "热门课程",
+          "text": "laptop,office,team",
+          "action": ""
+        },
+        {
+          "kind": "plans",
+          "title": "学习会员",
+          "text": "体验版,进阶版,全站通",
+          "action": ""
+        }
+      ]
+    },
+    {
+      "id": "PC-012",
+      "device": "PC",
+      "name": "Stride · 运动新品",
+      "category": "电商零售",
+      "style": "潮流动感",
+      "tags": "鞋服 运动 产品详情 购物车 品牌 潮牌 新品",
+      "theme": "stride",
+      "brand": "STRIDE",
+      "accent": "#1b1b1b",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "STRIDE",
+          "text": "New,Women,Men,Running",
+          "action": ""
+        },
+        {
+          "kind": "products",
+          "title": "Aero Runner 02",
+          "text": "全新轻盈缓震系列",
+          "action": "加入购物车",
+          "image": "shoe"
+        },
+        {
+          "kind": "goods",
+          "title": "你可能也喜欢",
+          "text": "fashion,shoe,gym,shoe",
+          "action": ""
+        }
+      ]
+    },
+    {
+      "id": "M-012",
+      "device": "M",
+      "name": "Stride · 运动新品",
+      "category": "电商零售",
+      "style": "潮流动感",
+      "tags": "鞋服 运动 产品详情 购物车 品牌 潮牌 新品",
+      "theme": "stride",
+      "brand": "STRIDE",
+      "accent": "#1b1b1b",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "STRIDE",
+          "text": "New,Women,Men,Running",
+          "action": ""
+        },
+        {
+          "kind": "products",
+          "title": "Aero Runner 02",
+          "text": "全新轻盈缓震系列",
+          "action": "加入购物车",
+          "image": "shoe"
+        },
+        {
+          "kind": "goods",
+          "title": "你可能也喜欢",
+          "text": "fashion,shoe,gym,shoe",
+          "action": ""
+        }
+      ]
+    },
+    {
+      "id": "PC-013",
+      "device": "PC",
+      "name": "绿洲 · 同城社区",
+      "category": "社交社区",
+      "style": "轻盈卡片",
+      "tags": "社交 社区 小程序 论坛 动态 信息流 分享 兴趣",
+      "theme": "social",
+      "brand": "绿洲",
+      "accent": "#007f69",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "绿洲",
+          "text": "动态,同城,关注",
+          "action": ""
+        },
+        {
+          "kind": "community",
+          "title": "社区动态",
+          "text": "分享你的生活",
+          "action": ""
+        }
+      ]
+    },
+    {
+      "id": "M-013",
+      "device": "M",
+      "name": "绿洲 · 同城社区",
+      "category": "社交社区",
+      "style": "轻盈卡片",
+      "tags": "社交 社区 小程序 论坛 动态 信息流 分享 兴趣",
+      "theme": "social",
+      "brand": "绿洲",
+      "accent": "#007f69",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "绿洲",
+          "text": "动态,同城,关注",
+          "action": ""
+        },
+        {
+          "kind": "community",
+          "title": "社区动态",
+          "text": "分享你的生活",
+          "action": ""
+        }
+      ]
+    },
+    {
+      "id": "PC-014",
+      "device": "PC",
+      "name": "栖居 · 房源预订",
+      "category": "生活服务",
+      "style": "通透雅致",
+      "tags": "房产 看房 公寓 租房 民宿 酒店 预订 预约 小程序 本地生活",
+      "theme": "home",
+      "brand": "栖居",
+      "accent": "#15554c",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "栖居",
+          "text": "寻找房源,我的预约,联系管家",
+          "action": ""
+        },
+        {
+          "kind": "cover",
+          "title": "把旅途，过成生活",
+          "text": "从城市公寓到山间别墅，发现心仪的家。",
+          "action": "在线预约",
+          "image": "house"
+        },
+        {
+          "kind": "booking",
+          "title": "预约看房",
+          "text": "选择到店日期",
+          "action": ""
+        },
+        {
+          "kind": "article",
+          "title": "更多精选房源",
+          "text": "house,hill,office",
+          "action": ""
+        }
+      ]
+    },
+    {
+      "id": "M-014",
+      "device": "M",
+      "name": "栖居 · 房源预订",
+      "category": "生活服务",
+      "style": "通透雅致",
+      "tags": "房产 看房 公寓 租房 民宿 酒店 预订 预约 小程序 本地生活",
+      "theme": "home",
+      "brand": "栖居",
+      "accent": "#15554c",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "栖居",
+          "text": "寻找房源,我的预约,联系管家",
+          "action": ""
+        },
+        {
+          "kind": "cover",
+          "title": "把旅途，过成生活",
+          "text": "从城市公寓到山间别墅，发现心仪的家。",
+          "action": "在线预约",
+          "image": "house"
+        },
+        {
+          "kind": "booking",
+          "title": "预约看房",
+          "text": "选择到店日期",
+          "action": ""
+        },
+        {
+          "kind": "article",
+          "title": "更多精选房源",
+          "text": "house,hill,office",
+          "action": ""
+        }
+      ]
+    },
+    {
+      "id": "PC-015",
+      "device": "PC",
+      "name": "森合 · 集团官网",
+      "category": "企业官网",
+      "style": "商务专业",
+      "tags": "企业 集团 B2B 制造业 服务 公司 官网 招聘 建筑 蓝色",
+      "theme": "group",
+      "brand": "森合集团",
+      "accent": "#0a54af",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "森合集团",
+          "text": "关于森合,产业布局,集团动态,联系我们",
+          "action": ""
+        },
+        {
+          "kind": "cover",
+          "title": "连接城市，共筑未来",
+          "text": "为全球城市提供可持续的智慧空间解决方案。",
+          "action": "了解业务",
+          "image": "city"
+        },
+        {
+          "kind": "features",
+          "title": "集团业务",
+          "text": "城市规划,绿色基建,智慧运营",
+          "action": ""
+        },
+        {
+          "kind": "contact",
+          "title": "联系我们",
+          "text": "留下邮箱，我们将与你联系。",
+          "action": ""
+        },
+        {
+          "kind": "footer",
+          "title": "森合集团",
+          "text": "共筑未来",
+          "action": ""
+        }
+      ]
+    },
+    {
+      "id": "M-015",
+      "device": "M",
+      "name": "森合 · 集团官网",
+      "category": "企业官网",
+      "style": "商务专业",
+      "tags": "企业 集团 B2B 制造业 服务 公司 官网 招聘 建筑 蓝色",
+      "theme": "group",
+      "brand": "森合集团",
+      "accent": "#0a54af",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "森合集团",
+          "text": "关于森合,产业布局,集团动态,联系我们",
+          "action": ""
+        },
+        {
+          "kind": "cover",
+          "title": "连接城市，共筑未来",
+          "text": "为全球城市提供可持续的智慧空间解决方案。",
+          "action": "了解业务",
+          "image": "city"
+        },
+        {
+          "kind": "features",
+          "title": "集团业务",
+          "text": "城市规划,绿色基建,智慧运营",
+          "action": ""
+        },
+        {
+          "kind": "contact",
+          "title": "联系我们",
+          "text": "留下邮箱，我们将与你联系。",
+          "action": ""
+        },
+        {
+          "kind": "footer",
+          "title": "森合集团",
+          "text": "共筑未来",
+          "action": ""
+        }
+      ]
+    },
+    {
+      "id": "PC-016",
+      "device": "PC",
+      "name": "Pulse · 健身预约",
+      "category": "生活服务",
+      "style": "高对比",
+      "tags": "健身 运动 预约 私教 课程 训练 小程序 健康",
+      "theme": "pulse",
+      "brand": "PULSE",
+      "accent": "#254b32",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "PULSE",
+          "text": "训练营,课程,预约",
+          "action": ""
+        },
+        {
+          "kind": "cover",
+          "title": "MOVE STRONG.",
+          "text": "科学训练，每一步都算数。",
+          "action": "预约体验",
+          "image": "gym"
+        },
+        {
+          "kind": "booking",
+          "title": "预约训练课程",
+          "text": "选择到店日期",
+          "action": ""
+        },
+        {
+          "kind": "plans",
+          "title": "会员计划",
+          "text": "体验卡,月卡,年卡",
+          "action": ""
+        }
+      ]
+    },
+    {
+      "id": "M-016",
+      "device": "M",
+      "name": "Pulse · 健身预约",
+      "category": "生活服务",
+      "style": "高对比",
+      "tags": "健身 运动 预约 私教 课程 训练 小程序 健康",
+      "theme": "pulse",
+      "brand": "PULSE",
+      "accent": "#254b32",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "PULSE",
+          "text": "训练营,课程,预约",
+          "action": ""
+        },
+        {
+          "kind": "cover",
+          "title": "MOVE STRONG.",
+          "text": "科学训练，每一步都算数。",
+          "action": "预约体验",
+          "image": "gym"
+        },
+        {
+          "kind": "booking",
+          "title": "预约训练课程",
+          "text": "选择到店日期",
+          "action": ""
+        },
+        {
+          "kind": "plans",
+          "title": "会员计划",
+          "text": "体验卡,月卡,年卡",
+          "action": ""
+        }
+      ]
+    },
+    {
+      "id": "PC-017",
+      "device": "PC",
+      "name": "Link · 账号登录",
+      "category": "通用页面",
+      "style": "简洁留白",
+      "tags": "认证 注册 登录 账号 表单 身份 工作空间 login",
+      "theme": "link",
+      "brand": "Link",
+      "accent": "#385ff5",
+      "blocks": [
+        {
+          "kind": "login",
+          "title": "欢迎回来",
+          "text": "登录 Link 团队工作空间",
+          "action": "登录",
+          "image": "hill"
+        }
+      ]
+    },
+    {
+      "id": "M-017",
+      "device": "M",
+      "name": "Link · 账号登录",
+      "category": "通用页面",
+      "style": "简洁留白",
+      "tags": "认证 注册 登录 账号 表单 身份 工作空间 login",
+      "theme": "link",
+      "brand": "Link",
+      "accent": "#385ff5",
+      "blocks": [
+        {
+          "kind": "login",
+          "title": "欢迎回来",
+          "text": "登录 Link 团队工作空间",
+          "action": "登录",
+          "image": "hill"
+        }
+      ]
+    },
+    {
+      "id": "PC-018",
+      "device": "PC",
+      "name": "Echo · 开发者平台",
+      "category": "AI 应用",
+      "style": "极简技术",
+      "tags": "API 模型 技术 文档 服务 订阅 定价 AI 开发者",
+      "theme": "echo",
+      "brand": "Echo API",
+      "accent": "#181a23",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "Echo API",
+          "text": "产品,文档,定价",
+          "action": ""
+        },
+        {
+          "kind": "plans",
+          "title": "从个人实验到企业规模",
+          "text": "开发者,专业版,企业版",
+          "action": ""
+        },
+        {
+          "kind": "accordion",
+          "title": "可以随时切换方案吗？",
+          "text": "可在下个结算周期自由更改套餐。",
+          "action": ""
+        },
+        {
+          "kind": "contact",
+          "title": "申请企业试用",
+          "text": "留下邮箱，我们将与你联系。",
+          "action": ""
+        }
+      ]
+    },
+    {
+      "id": "M-018",
+      "device": "M",
+      "name": "Echo · 开发者平台",
+      "category": "AI 应用",
+      "style": "极简技术",
+      "tags": "API 模型 技术 文档 服务 订阅 定价 AI 开发者",
+      "theme": "echo",
+      "brand": "Echo API",
+      "accent": "#181a23",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "Echo API",
+          "text": "产品,文档,定价",
+          "action": ""
+        },
+        {
+          "kind": "plans",
+          "title": "从个人实验到企业规模",
+          "text": "开发者,专业版,企业版",
+          "action": ""
+        },
+        {
+          "kind": "accordion",
+          "title": "可以随时切换方案吗？",
+          "text": "可在下个结算周期自由更改套餐。",
+          "action": ""
+        },
+        {
+          "kind": "contact",
+          "title": "申请企业试用",
+          "text": "留下邮箱，我们将与你联系。",
+          "action": ""
+        }
+      ]
+    },
+    {
+      "id": "PC-019",
+      "device": "PC",
+      "name": "Prism · BI 分析中心",
+      "category": "数据智能",
+      "style": "深色科技",
+      "tags": "BI 企业分析 可视化 报表 business intelligence analytics dashboard metrics 数据分析",
+      "theme": "prism",
+      "brand": "Prism",
+      "accent": "#63e6cd",
+      "blocks": [
+        {
+          "kind": "insight",
+          "title": "经营分析",
+          "text": "本月销售额,活跃用户,订单数,转化率",
+          "action": ""
+        }
+      ]
+    },
+    {
+      "id": "M-019",
+      "device": "M",
+      "name": "Prism · BI 分析中心",
+      "category": "数据智能",
+      "style": "深色科技",
+      "tags": "BI 企业分析 可视化 报表 business intelligence analytics dashboard metrics 数据分析",
+      "theme": "prism",
+      "brand": "Prism",
+      "accent": "#63e6cd",
+      "blocks": [
+        {
+          "kind": "insight",
+          "title": "经营分析",
+          "text": "本月销售额,活跃用户,订单数,转化率",
+          "action": ""
+        }
+      ]
+    },
+    {
+      "id": "PC-020",
+      "device": "PC",
+      "name": "Relay · CRM 客户管理",
+      "category": "管理后台",
+      "style": "高效办公",
+      "tags": "CRM 商机 客户管理 销售管道 leads pipeline sales customer",
+      "theme": "relay",
+      "brand": "Relay",
+      "accent": "#6449e6",
+      "blocks": [
+        {
+          "kind": "deals",
+          "title": "销售管道",
+          "text": "需求确认,方案沟通,商务谈判,赢单",
+          "action": ""
+        }
+      ]
+    },
+    {
+      "id": "M-020",
+      "device": "M",
+      "name": "Relay · CRM 客户管理",
+      "category": "管理后台",
+      "style": "高效办公",
+      "tags": "CRM 商机 客户管理 销售管道 leads pipeline sales customer",
+      "theme": "relay",
+      "brand": "Relay",
+      "accent": "#6449e6",
+      "blocks": [
+        {
+          "kind": "deals",
+          "title": "销售管道",
+          "text": "需求确认,方案沟通,商务谈判,赢单",
+          "action": ""
+        }
+      ]
+    },
+    {
+      "id": "PC-021",
+      "device": "PC",
+      "name": "Market · 多商户商城",
+      "category": "电商零售",
+      "style": "活力橙色",
+      "tags": "B2B2C B2B 多店 多商家 多商户商城 采购 批发 购物 mall marketplace ecommerce vendors shopping",
+      "theme": "market",
+      "brand": "Market",
+      "accent": "#ea5525",
+      "blocks": [
+        {
+          "kind": "mall",
+          "title": "好物，来自每一家",
+          "text": "品牌直营,独立商家,企业采购",
+          "action": ""
+        }
+      ]
+    },
+    {
+      "id": "M-021",
+      "device": "M",
+      "name": "Market · 多商户商城",
+      "category": "电商零售",
+      "style": "活力橙色",
+      "tags": "B2B2C B2B 多店 多商家 多商户商城 采购 批发 购物 mall marketplace ecommerce vendors shopping",
+      "theme": "market",
+      "brand": "Market",
+      "accent": "#ea5525",
+      "blocks": [
+        {
+          "kind": "mall",
+          "title": "好物，来自每一家",
+          "text": "品牌直营,独立商家,企业采购",
+          "action": ""
+        }
+      ]
+    },
+    {
+      "id": "PC-022",
+      "device": "PC",
+      "name": "Atlas · 系统管理后台",
+      "category": "管理后台",
+      "style": "商务蓝白",
+      "tags": "Vben Vue Vben Admin 后台管理系统 系统管理 权限 角色 用户管理 admin RBAC roles access",
+      "theme": "atlas",
+      "brand": "Atlas",
+      "accent": "#2563eb",
+      "blocks": [
+        {
+          "kind": "console",
+          "title": "用户管理",
+          "text": "管理员,运营,访客",
+          "action": ""
+        }
+      ]
+    },
+    {
+      "id": "M-022",
+      "device": "M",
+      "name": "Atlas · 系统管理后台",
+      "category": "管理后台",
+      "style": "商务蓝白",
+      "tags": "Vben Vue Vben Admin 后台管理系统 系统管理 权限 角色 用户管理 admin RBAC roles access",
+      "theme": "atlas",
+      "brand": "Atlas",
+      "accent": "#2563eb",
+      "blocks": [
+        {
+          "kind": "console",
+          "title": "用户管理",
+          "text": "管理员,运营,访客",
+          "action": ""
+        }
+      ]
+    },
+    {
+      "id": "PC-023",
+      "device": "PC",
+      "name": "Tide · 独立博客",
+      "category": "个人作品",
+      "style": "杂志排版",
+      "tags": "博客 个人博客 日志 随笔 写作 摄影 blog journal writing photo editorial",
+      "theme": "tide",
+      "brand": "Tide",
+      "accent": "#145e59",
+      "blocks": [
+        {
+          "kind": "journal",
+          "title": "沿着海岸线，走向那座灯塔",
+          "text": "在大西洋的尽头，记录光、风和一座孤独的灯塔。",
+          "action": "阅读全文",
+          "image": "coast"
+        }
+      ]
+    },
+    {
+      "id": "M-023",
+      "device": "M",
+      "name": "Tide · 独立博客",
+      "category": "个人作品",
+      "style": "杂志排版",
+      "tags": "博客 个人博客 日志 随笔 写作 摄影 blog journal writing photo editorial",
+      "theme": "tide",
+      "brand": "Tide",
+      "accent": "#145e59",
+      "blocks": [
+        {
+          "kind": "journal",
+          "title": "沿着海岸线，走向那座灯塔",
+          "text": "在大西洋的尽头，记录光、风和一座孤独的灯塔。",
+          "action": "阅读全文",
+          "image": "coast"
+        }
+      ]
+    }
+  ]
+}

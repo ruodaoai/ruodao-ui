@@ -1,0 +1,11 @@
+<template>
+  <view class="section"><text class="title">{{ title }}</text><text class="hint">{{ hint }}</text></view>
+</template>
+<script setup lang="uts">
+defineProps<{title:string,hint:string}>()
+</script>
+<style>
+.section{flex-direction:row;justify-content:space-between;align-items:center;margin:18px 0 12px}
+.title{font-size:19px;color:#191937;font-weight:bold}
+.hint{font-size:12px;color:#747889}
+</style>

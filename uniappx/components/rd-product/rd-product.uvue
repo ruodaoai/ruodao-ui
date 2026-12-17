@@ -1,0 +1,15 @@
+<template>
+  <view class="product"><image class="photo" :src="src" mode="aspectFill"/><view class="info"><text class="name">{{ title }}</text><text class="price">¥{{ price }}</text></view><rd-stepper :value="value" @change="update" /></view>
+</template>
+<script setup lang="uts">
+defineProps<{title:string,src:string,price:number,value:number}>()
+const emit=defineEmits(['change'])
+function update(qty:number){emit('change',qty)}
+</script>
+<style>
+.product{flex-direction:row;align-items:center;background-color:#ffffff;padding:11px;border-radius:18px;margin-bottom:10px}
+.info{flex:1;padding:0 10px}
+.photo{width:69px;height:69px;border-radius:12px}
+.name{font-size:15px;font-weight:bold;color:#242139}
+.price{font-size:15px;font-weight:bold;color:#de5923;margin-top:7px}
+</style>

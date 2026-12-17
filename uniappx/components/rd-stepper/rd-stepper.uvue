@@ -1,0 +1,13 @@
+<template>
+  <view class="stepper"><text class="control" @click="change(-1)">−</text><text class="number">{{ value }}</text><text class="control" @click="change(1)">＋</text></view>
+</template>
+<script setup lang="uts">
+const props=defineProps<{value:number}>()
+const emit=defineEmits(['change'])
+function change(by:number){emit('change',Math.max(0,Math.min(99,props.value+by)))}
+</script>
+<style>
+.stepper{flex-direction:row;align-items:center}
+.control{padding:6px 9px;font-size:17px;text-align:center;background-color:#edebff;color:#463acc;border-radius:10px}
+.number{width:32px;font-size:15px;text-align:center}
+</style>

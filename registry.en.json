@@ -1,0 +1,1693 @@
+{
+  "version": 1,
+  "primitives": {
+    "button": [
+      "Button",
+      "Get started",
+      ""
+    ],
+    "input": [
+      "Input",
+      "Project name",
+      "Enter project name"
+    ],
+    "select": [
+      "Select",
+      "Workspace",
+      "Product,Operations,Engineering"
+    ],
+    "switch": [
+      "Switch",
+      "Notifications",
+      ""
+    ],
+    "checkbox": [
+      "Checkbox",
+      "Remember me",
+      ""
+    ],
+    "slider": [
+      "Slider",
+      "Brightness",
+      "65"
+    ],
+    "tabs": [
+      "Tabs",
+      "Overview,Activity,Files",
+      ""
+    ],
+    "badge": [
+      "Badge",
+      "In progress",
+      ""
+    ],
+    "avatar": [
+      "Avatar",
+      "Alex Chen",
+      "Product designer"
+    ],
+    "progress": [
+      "Progress",
+      "Project progress",
+      "72"
+    ],
+    "alert": [
+      "Alert",
+      "Saved",
+      "Changes saved locally."
+    ],
+    "card": [
+      "Card",
+      "Workspace",
+      "Manage your files and team in one place."
+    ],
+    "accordion": [
+      "Accordion",
+      "How do I start?",
+      "Select a preset or drag a control to the canvas."
+    ],
+    "pagination": [
+      "Pagination",
+      "Page",
+      "5"
+    ]
+  },
+  "sections": {
+    "insight": [
+      "BI analytics",
+      "Business overview",
+      "Revenue,Active users,Orders,Conversion"
+    ],
+    "deals": [
+      "CRM pipeline",
+      "Sales pipeline",
+      "Discovery,Proposal,Negotiation,Won"
+    ],
+    "mall": [
+      "Marketplace",
+      "Good finds, together.",
+      "Brands,Indie shops,Wholesale"
+    ],
+    "console": [
+      "Administration",
+      "Users",
+      "Admin,Editor,Guest"
+    ],
+    "journal": [
+      "Blog post",
+      "The lighthouse at the edge of the world",
+      "A journal of wind and light on the Atlantic coast."
+    ],
+    "nav": [
+      "Navigation",
+      "Nova",
+      "Products,Solutions,Resources,About"
+    ],
+    "hero": [
+      "Hero",
+      "Imagine more",
+      "Move faster from idea to launch."
+    ],
+    "features": [
+      "Features",
+      "Highlights",
+      "Responsive,Collaborative,Secure"
+    ],
+    "stats": [
+      "Metrics",
+      "Overview",
+      "Sales,Orders,Customers,Conversion"
+    ],
+    "reports": [
+      "Charts",
+      "Revenue",
+      "Channels"
+    ],
+    "table": [
+      "Table",
+      "Recent orders",
+      "Order,Product,Amount,Status"
+    ],
+    "goods": [
+      "Product grid",
+      "Featured",
+      "chair,sofa,lamp,cushion"
+    ],
+    "article": [
+      "Articles",
+      "Editor's picks",
+      "lake,road,forest"
+    ],
+    "contact": [
+      "Contact form",
+      "Contact us",
+      "Leave your email and we will be in touch."
+    ],
+    "footer": [
+      "Footer",
+      "Nova Studio",
+      "Crafted with care"
+    ],
+    "dashboard": [
+      "Dashboard",
+      "Overview",
+      "Sales,Orders,Customers,Conversion"
+    ],
+    "chat": [
+      "AI chat",
+      "What would you like to do?",
+      "Summarize,Write,Brainstorm"
+    ],
+    "cover": [
+      "Cover",
+      "Where land meets sea",
+      "Discover journeys worth saving."
+    ],
+    "story": [
+      "Featured story",
+      "Another side of the city",
+      "One city. Two ways of living."
+    ],
+    "products": [
+      "Product detail",
+      "Sports collection",
+      "Comfort meets performance."
+    ],
+    "booking": [
+      "Booking",
+      "Book a service",
+      "Choose a date"
+    ],
+    "plans": [
+      "Pricing",
+      "Find your plan",
+      "Personal,Pro,Team"
+    ],
+    "board": [
+      "Kanban",
+      "Product sprint",
+      "To do,In progress,Done"
+    ],
+    "login": [
+      "Sign in",
+      "Welcome back",
+      "Continue with your work email"
+    ],
+    "community": [
+      "Community",
+      "Discover",
+      "Share an update"
+    ]
+  },
+  "images": [
+    "audio",
+    "coast",
+    "camera",
+    "speaker",
+    "latte",
+    "chair",
+    "lamp",
+    "sofa",
+    "cushion",
+    "lake",
+    "hill",
+    "city",
+    "team",
+    "office",
+    "trip",
+    "food",
+    "fashion",
+    "gym",
+    "coffee",
+    "laptop",
+    "night",
+    "house",
+    "shoe",
+    "road",
+    "forest"
+  ],
+  "templates": [
+    {
+      "id": "PC-001",
+      "device": "PC",
+      "name": "Orbit · SaaS launch",
+      "category": "Corporate",
+      "style": "Dark tech",
+      "tags": "SaaS tech purple landing page developer",
+      "theme": "orbit",
+      "brand": "Orbit",
+      "accent": "#8360ff",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "Orbit",
+          "text": "Product,Solutions,Developers,Pricing",
+          "action": ""
+        },
+        {
+          "kind": "hero",
+          "title": "Build beyond limits.",
+          "text": "The intelligent workspace to build, launch, and scale your next big idea.",
+          "action": "Get started",
+          "image": "night"
+        },
+        {
+          "kind": "features",
+          "title": "One platform, endless possibilities",
+          "text": "Develop faster,Deploy globally,Scale securely",
+          "action": ""
+        },
+        {
+          "kind": "plans",
+          "title": "Plans for everyone",
+          "text": "Starter,Pro,Enterprise",
+          "action": ""
+        },
+        {
+          "kind": "footer",
+          "title": "Orbit",
+          "text": "Built for creators",
+          "action": ""
+        }
+      ],
+      "locale": "en"
+    },
+    {
+      "id": "M-001",
+      "device": "M",
+      "name": "Orbit · SaaS launch",
+      "category": "Corporate",
+      "style": "Dark tech",
+      "tags": "SaaS tech purple landing page developer",
+      "theme": "orbit",
+      "brand": "Orbit",
+      "accent": "#8360ff",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "Orbit",
+          "text": "Product,Solutions,Developers,Pricing",
+          "action": ""
+        },
+        {
+          "kind": "hero",
+          "title": "Build beyond limits.",
+          "text": "The intelligent workspace to build, launch, and scale your next big idea.",
+          "action": "Get started",
+          "image": "night"
+        },
+        {
+          "kind": "features",
+          "title": "One platform, endless possibilities",
+          "text": "Develop faster,Deploy globally,Scale securely",
+          "action": ""
+        },
+        {
+          "kind": "plans",
+          "title": "Plans for everyone",
+          "text": "Starter,Pro,Enterprise",
+          "action": ""
+        },
+        {
+          "kind": "footer",
+          "title": "Orbit",
+          "text": "Built for creators",
+          "action": ""
+        }
+      ],
+      "locale": "en"
+    },
+    {
+      "id": "PC-002",
+      "device": "PC",
+      "name": "FlowDesk · Dashboard",
+      "category": "Admin",
+      "style": "Light",
+      "tags": "ERP dashboard analytics inventory sales",
+      "theme": "flow",
+      "brand": "FlowDesk",
+      "accent": "#375eff",
+      "blocks": [
+        {
+          "kind": "dashboard",
+          "title": "Overview",
+          "text": "Revenue,Orders,New customers,Conversion",
+          "action": ""
+        },
+        {
+          "kind": "reports",
+          "title": "Sales trend",
+          "text": "Sales channels",
+          "action": ""
+        },
+        {
+          "kind": "table",
+          "title": "Recent orders",
+          "text": "Order,Product,Amount,Status",
+          "action": ""
+        }
+      ],
+      "locale": "en"
+    },
+    {
+      "id": "M-002",
+      "device": "M",
+      "name": "FlowDesk · Dashboard",
+      "category": "Admin",
+      "style": "Light",
+      "tags": "ERP dashboard analytics inventory sales",
+      "theme": "flow",
+      "brand": "FlowDesk",
+      "accent": "#375eff",
+      "blocks": [
+        {
+          "kind": "dashboard",
+          "title": "Overview",
+          "text": "Revenue,Orders,New customers,Conversion",
+          "action": ""
+        },
+        {
+          "kind": "reports",
+          "title": "Sales trend",
+          "text": "Sales channels",
+          "action": ""
+        },
+        {
+          "kind": "table",
+          "title": "Recent orders",
+          "text": "Order,Product,Amount,Status",
+          "action": ""
+        }
+      ],
+      "locale": "en"
+    },
+    {
+      "id": "PC-003",
+      "device": "PC",
+      "name": "Forma · Home store",
+      "category": "Commerce",
+      "style": "Minimal",
+      "tags": "Furniture warm minimal shopping brand retail shop",
+      "theme": "forma",
+      "brand": "Forma",
+      "accent": "#493d32",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "Forma",
+          "text": "Shop,Collections,About,Journal",
+          "action": ""
+        },
+        {
+          "kind": "hero",
+          "title": "Designed for\nslow living.",
+          "text": "Thoughtful furniture for everyday moments.",
+          "action": "Shop collection",
+          "image": "chair"
+        },
+        {
+          "kind": "goods",
+          "title": "New arrivals",
+          "text": "chair,sofa,lamp,cushion",
+          "action": ""
+        },
+        {
+          "kind": "footer",
+          "title": "Forma",
+          "text": "Objects for everyday living",
+          "action": ""
+        }
+      ],
+      "locale": "en"
+    },
+    {
+      "id": "M-003",
+      "device": "M",
+      "name": "Forma · Home store",
+      "category": "Commerce",
+      "style": "Minimal",
+      "tags": "Furniture warm minimal shopping brand retail shop",
+      "theme": "forma",
+      "brand": "Forma",
+      "accent": "#493d32",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "Forma",
+          "text": "Shop,Collections,About,Journal",
+          "action": ""
+        },
+        {
+          "kind": "hero",
+          "title": "Designed for\nslow living.",
+          "text": "Thoughtful furniture for everyday moments.",
+          "action": "Shop collection",
+          "image": "chair"
+        },
+        {
+          "kind": "goods",
+          "title": "New arrivals",
+          "text": "chair,sofa,lamp,cushion",
+          "action": ""
+        },
+        {
+          "kind": "footer",
+          "title": "Forma",
+          "text": "Objects for everyday living",
+          "action": ""
+        }
+      ],
+      "locale": "en"
+    },
+    {
+      "id": "PC-004",
+      "device": "PC",
+      "name": "Summit · Travel",
+      "category": "Portals",
+      "style": "Natural",
+      "tags": "travel mountains outdoor destinations magazine",
+      "theme": "travel",
+      "brand": "Summit",
+      "accent": "#216859",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "Summit",
+          "text": "Explore,Inspiration,Routes,Journal",
+          "action": ""
+        },
+        {
+          "kind": "cover",
+          "title": "Find your wild.",
+          "text": "Discover your next trip among mountains, lakes and forests.",
+          "action": "Explore",
+          "image": "lake"
+        },
+        {
+          "kind": "article",
+          "title": "Seasonal inspiration",
+          "text": "trip,hill,road",
+          "action": ""
+        },
+        {
+          "kind": "booking",
+          "title": "Plan a trip",
+          "text": "Choose a date",
+          "action": ""
+        }
+      ],
+      "locale": "en"
+    },
+    {
+      "id": "M-004",
+      "device": "M",
+      "name": "Summit · Travel",
+      "category": "Portals",
+      "style": "Natural",
+      "tags": "travel mountains outdoor destinations magazine",
+      "theme": "travel",
+      "brand": "Summit",
+      "accent": "#216859",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "Summit",
+          "text": "Explore,Inspiration,Routes,Journal",
+          "action": ""
+        },
+        {
+          "kind": "cover",
+          "title": "Find your wild.",
+          "text": "Discover your next trip among mountains, lakes and forests.",
+          "action": "Explore",
+          "image": "lake"
+        },
+        {
+          "kind": "article",
+          "title": "Seasonal inspiration",
+          "text": "trip,hill,road",
+          "action": ""
+        },
+        {
+          "kind": "booking",
+          "title": "Plan a trip",
+          "text": "Choose a date",
+          "action": ""
+        }
+      ],
+      "locale": "en"
+    },
+    {
+      "id": "PC-005",
+      "device": "PC",
+      "name": "Muse · AI assistant",
+      "category": "AI apps",
+      "style": "Soft gradient",
+      "tags": "AI chat conversation assistant chatbot",
+      "theme": "muse",
+      "brand": "Muse AI",
+      "accent": "#7958ee",
+      "blocks": [
+        {
+          "kind": "chat",
+          "title": "What shall we create?",
+          "text": "Brainstorm,Summarize,Code,Analyze",
+          "action": ""
+        }
+      ],
+      "locale": "en"
+    },
+    {
+      "id": "M-005",
+      "device": "M",
+      "name": "Muse · AI assistant",
+      "category": "AI apps",
+      "style": "Soft gradient",
+      "tags": "AI chat conversation assistant chatbot",
+      "theme": "muse",
+      "brand": "Muse AI",
+      "accent": "#7958ee",
+      "blocks": [
+        {
+          "kind": "chat",
+          "title": "What shall we create?",
+          "text": "Brainstorm,Summarize,Code,Analyze",
+          "action": ""
+        }
+      ],
+      "locale": "en"
+    },
+    {
+      "id": "PC-006",
+      "device": "PC",
+      "name": "Vanta · Design studio",
+      "category": "Portfolio",
+      "style": "Editorial",
+      "tags": "creative designer portfolio graphic fashion minimalist",
+      "theme": "studio",
+      "brand": "VANTA®",
+      "accent": "#202020",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "VANTA®",
+          "text": "Work,Studio,Contact",
+          "action": ""
+        },
+        {
+          "kind": "cover",
+          "title": "Independent\nDesign Studio.",
+          "text": "Branding, digital experiences & art direction.",
+          "action": "View work",
+          "image": "fashion"
+        },
+        {
+          "kind": "article",
+          "title": "Selected work",
+          "text": "shoe,office,city",
+          "action": ""
+        },
+        {
+          "kind": "footer",
+          "title": "VANTA®",
+          "text": "Available for collaborations",
+          "action": ""
+        }
+      ],
+      "locale": "en"
+    },
+    {
+      "id": "M-006",
+      "device": "M",
+      "name": "Vanta · Design studio",
+      "category": "Portfolio",
+      "style": "Editorial",
+      "tags": "creative designer portfolio graphic fashion minimalist",
+      "theme": "studio",
+      "brand": "VANTA®",
+      "accent": "#202020",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "VANTA®",
+          "text": "Work,Studio,Contact",
+          "action": ""
+        },
+        {
+          "kind": "cover",
+          "title": "Independent\nDesign Studio.",
+          "text": "Branding, digital experiences & art direction.",
+          "action": "View work",
+          "image": "fashion"
+        },
+        {
+          "kind": "article",
+          "title": "Selected work",
+          "text": "shoe,office,city",
+          "action": ""
+        },
+        {
+          "kind": "footer",
+          "title": "VANTA®",
+          "text": "Available for collaborations",
+          "action": ""
+        }
+      ],
+      "locale": "en"
+    },
+    {
+      "id": "PC-007",
+      "device": "PC",
+      "name": "Focus · CMS news",
+      "category": "Portals",
+      "style": "Newsprint",
+      "tags": "CMS news press magazine article city portal",
+      "theme": "news",
+      "brand": "Focus",
+      "accent": "#d43b32",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "Focus",
+          "text": "Home,Cities,Finance,Business,Culture,Opinion",
+          "action": ""
+        },
+        {
+          "kind": "story",
+          "title": "Rethinking the city skyline",
+          "text": "Architecture · Urban life",
+          "action": "Read story",
+          "image": "city"
+        },
+        {
+          "kind": "article",
+          "title": "Today’s picks",
+          "text": "office,team,forest",
+          "action": ""
+        },
+        {
+          "kind": "footer",
+          "title": "Focus",
+          "text": "Cities in perspective",
+          "action": ""
+        }
+      ],
+      "locale": "en"
+    },
+    {
+      "id": "M-007",
+      "device": "M",
+      "name": "Focus · CMS news",
+      "category": "Portals",
+      "style": "Newsprint",
+      "tags": "CMS news press magazine article city portal",
+      "theme": "news",
+      "brand": "Focus",
+      "accent": "#d43b32",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "Focus",
+          "text": "Home,Cities,Finance,Business,Culture,Opinion",
+          "action": ""
+        },
+        {
+          "kind": "story",
+          "title": "Rethinking the city skyline",
+          "text": "Architecture · Urban life",
+          "action": "Read story",
+          "image": "city"
+        },
+        {
+          "kind": "article",
+          "title": "Today’s picks",
+          "text": "office,team,forest",
+          "action": ""
+        },
+        {
+          "kind": "footer",
+          "title": "Focus",
+          "text": "Cities in perspective",
+          "action": ""
+        }
+      ],
+      "locale": "en"
+    },
+    {
+      "id": "PC-008",
+      "device": "PC",
+      "name": "Yike · Coffee pickup",
+      "category": "Services",
+      "style": "Warm retro",
+      "tags": "coffee pickup food delivery café ordering mini app menu",
+      "theme": "cafe",
+      "brand": "Yike Coffee",
+      "accent": "#80442b",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "Yike Coffee",
+          "text": "Stores,Orders,Membership",
+          "action": ""
+        },
+        {
+          "kind": "cover",
+          "title": "Your daily coffee.",
+          "text": "Hand roasted. Freshly ground.",
+          "action": "Order now",
+          "image": "coffee"
+        },
+        {
+          "kind": "goods",
+          "title": "Bestsellers",
+          "text": "coffee,food,latte",
+          "action": ""
+        },
+        {
+          "kind": "booking",
+          "title": "Schedule pickup",
+          "text": "Choose a date",
+          "action": ""
+        }
+      ],
+      "locale": "en"
+    },
+    {
+      "id": "M-008",
+      "device": "M",
+      "name": "Yike · Coffee pickup",
+      "category": "Services",
+      "style": "Warm retro",
+      "tags": "coffee pickup food delivery café ordering mini app menu",
+      "theme": "cafe",
+      "brand": "Yike Coffee",
+      "accent": "#80442b",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "Yike Coffee",
+          "text": "Stores,Orders,Membership",
+          "action": ""
+        },
+        {
+          "kind": "cover",
+          "title": "Your daily coffee.",
+          "text": "Hand roasted. Freshly ground.",
+          "action": "Order now",
+          "image": "coffee"
+        },
+        {
+          "kind": "goods",
+          "title": "Bestsellers",
+          "text": "coffee,food,latte",
+          "action": ""
+        },
+        {
+          "kind": "booking",
+          "title": "Schedule pickup",
+          "text": "Choose a date",
+          "action": ""
+        }
+      ],
+      "locale": "en"
+    },
+    {
+      "id": "PC-009",
+      "device": "PC",
+      "name": "Arc · Finance",
+      "category": "Admin",
+      "style": "Dark data",
+      "tags": "dark green finance financial dashboard investment assets ERP",
+      "theme": "arc",
+      "brand": "Arc Finance",
+      "accent": "#45dfae",
+      "blocks": [
+        {
+          "kind": "dashboard",
+          "title": "Assets",
+          "text": "Balance,Income,Expenses,Returns",
+          "action": ""
+        },
+        {
+          "kind": "reports",
+          "title": "Performance",
+          "text": "Portfolio",
+          "action": ""
+        },
+        {
+          "kind": "table",
+          "title": "Transactions",
+          "text": "ID,Item,Amount,Status",
+          "action": ""
+        }
+      ],
+      "locale": "en"
+    },
+    {
+      "id": "M-009",
+      "device": "M",
+      "name": "Arc · Finance",
+      "category": "Admin",
+      "style": "Dark data",
+      "tags": "dark green finance financial dashboard investment assets ERP",
+      "theme": "arc",
+      "brand": "Arc Finance",
+      "accent": "#45dfae",
+      "blocks": [
+        {
+          "kind": "dashboard",
+          "title": "Assets",
+          "text": "Balance,Income,Expenses,Returns",
+          "action": ""
+        },
+        {
+          "kind": "reports",
+          "title": "Performance",
+          "text": "Portfolio",
+          "action": ""
+        },
+        {
+          "kind": "table",
+          "title": "Transactions",
+          "text": "ID,Item,Amount,Status",
+          "action": ""
+        }
+      ],
+      "locale": "en"
+    },
+    {
+      "id": "PC-010",
+      "device": "PC",
+      "name": "Sprint · Team projects",
+      "category": "Admin",
+      "style": "Productivity",
+      "tags": "project management collaboration kanban tasks",
+      "theme": "sprint",
+      "brand": "Sprint",
+      "accent": "#6554e8",
+      "blocks": [
+        {
+          "kind": "board",
+          "title": "Product board",
+          "text": "To do,In progress,Done",
+          "action": ""
+        },
+        {
+          "kind": "progress",
+          "title": "Sprint progress",
+          "text": "62",
+          "action": ""
+        }
+      ],
+      "locale": "en"
+    },
+    {
+      "id": "M-010",
+      "device": "M",
+      "name": "Sprint · Team projects",
+      "category": "Admin",
+      "style": "Productivity",
+      "tags": "project management collaboration kanban tasks",
+      "theme": "sprint",
+      "brand": "Sprint",
+      "accent": "#6554e8",
+      "blocks": [
+        {
+          "kind": "board",
+          "title": "Product board",
+          "text": "To do,In progress,Done",
+          "action": ""
+        },
+        {
+          "kind": "progress",
+          "title": "Sprint progress",
+          "text": "62",
+          "action": ""
+        }
+      ],
+      "locale": "en"
+    },
+    {
+      "id": "PC-011",
+      "device": "PC",
+      "name": "Learn · Classes",
+      "category": "Education",
+      "style": "Bright",
+      "tags": "education online courses training learning school",
+      "theme": "learn",
+      "brand": "Learn",
+      "accent": "#2657d5",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "Learn",
+          "text": "Discover,Study plan,My courses",
+          "action": ""
+        },
+        {
+          "kind": "cover",
+          "title": "Learn by doing.",
+          "text": "Build skills through real projects and mentoring.",
+          "action": "Browse classes",
+          "image": "team"
+        },
+        {
+          "kind": "article",
+          "title": "Popular courses",
+          "text": "laptop,office,team",
+          "action": ""
+        },
+        {
+          "kind": "plans",
+          "title": "Membership",
+          "text": "Trial,Plus,All access",
+          "action": ""
+        }
+      ],
+      "locale": "en"
+    },
+    {
+      "id": "M-011",
+      "device": "M",
+      "name": "Learn · Classes",
+      "category": "Education",
+      "style": "Bright",
+      "tags": "education online courses training learning school",
+      "theme": "learn",
+      "brand": "Learn",
+      "accent": "#2657d5",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "Learn",
+          "text": "Discover,Study plan,My courses",
+          "action": ""
+        },
+        {
+          "kind": "cover",
+          "title": "Learn by doing.",
+          "text": "Build skills through real projects and mentoring.",
+          "action": "Browse classes",
+          "image": "team"
+        },
+        {
+          "kind": "article",
+          "title": "Popular courses",
+          "text": "laptop,office,team",
+          "action": ""
+        },
+        {
+          "kind": "plans",
+          "title": "Membership",
+          "text": "Trial,Plus,All access",
+          "action": ""
+        }
+      ],
+      "locale": "en"
+    },
+    {
+      "id": "PC-012",
+      "device": "PC",
+      "name": "Stride · Sportswear",
+      "category": "Commerce",
+      "style": "Bold",
+      "tags": "shoes apparel sports retail product detail cart",
+      "theme": "stride",
+      "brand": "STRIDE",
+      "accent": "#1b1b1b",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "STRIDE",
+          "text": "New,Women,Men,Running",
+          "action": ""
+        },
+        {
+          "kind": "products",
+          "title": "Aero Runner 02",
+          "text": "Lightweight cushioning",
+          "action": "Add to cart",
+          "image": "shoe"
+        },
+        {
+          "kind": "goods",
+          "title": "You may also like",
+          "text": "fashion,shoe,gym,shoe",
+          "action": ""
+        }
+      ],
+      "locale": "en"
+    },
+    {
+      "id": "M-012",
+      "device": "M",
+      "name": "Stride · Sportswear",
+      "category": "Commerce",
+      "style": "Bold",
+      "tags": "shoes apparel sports retail product detail cart",
+      "theme": "stride",
+      "brand": "STRIDE",
+      "accent": "#1b1b1b",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "STRIDE",
+          "text": "New,Women,Men,Running",
+          "action": ""
+        },
+        {
+          "kind": "products",
+          "title": "Aero Runner 02",
+          "text": "Lightweight cushioning",
+          "action": "Add to cart",
+          "image": "shoe"
+        },
+        {
+          "kind": "goods",
+          "title": "You may also like",
+          "text": "fashion,shoe,gym,shoe",
+          "action": ""
+        }
+      ],
+      "locale": "en"
+    },
+    {
+      "id": "PC-013",
+      "device": "PC",
+      "name": "Oasis · Community",
+      "category": "Social",
+      "style": "Cards",
+      "tags": "community forum social feed interests",
+      "theme": "social",
+      "brand": "Oasis",
+      "accent": "#007f69",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "Oasis",
+          "text": "Feed,Local,Following",
+          "action": ""
+        },
+        {
+          "kind": "community",
+          "title": "Community",
+          "text": "Share a moment",
+          "action": ""
+        }
+      ],
+      "locale": "en"
+    },
+    {
+      "id": "M-013",
+      "device": "M",
+      "name": "Oasis · Community",
+      "category": "Social",
+      "style": "Cards",
+      "tags": "community forum social feed interests",
+      "theme": "social",
+      "brand": "Oasis",
+      "accent": "#007f69",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "Oasis",
+          "text": "Feed,Local,Following",
+          "action": ""
+        },
+        {
+          "kind": "community",
+          "title": "Community",
+          "text": "Share a moment",
+          "action": ""
+        }
+      ],
+      "locale": "en"
+    },
+    {
+      "id": "PC-014",
+      "device": "PC",
+      "name": "Haven · Rentals",
+      "category": "Services",
+      "style": "Elegant",
+      "tags": "real estate apartment home rentals hotel booking",
+      "theme": "home",
+      "brand": "Haven",
+      "accent": "#15554c",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "Haven",
+          "text": "Browse,Bookings,Concierge",
+          "action": ""
+        },
+        {
+          "kind": "cover",
+          "title": "Stay like a local.",
+          "text": "Find your place in a city loft or a mountain retreat.",
+          "action": "Book online",
+          "image": "house"
+        },
+        {
+          "kind": "booking",
+          "title": "Schedule a visit",
+          "text": "Choose a date",
+          "action": ""
+        },
+        {
+          "kind": "article",
+          "title": "Explore homes",
+          "text": "house,hill,office",
+          "action": ""
+        }
+      ],
+      "locale": "en"
+    },
+    {
+      "id": "M-014",
+      "device": "M",
+      "name": "Haven · Rentals",
+      "category": "Services",
+      "style": "Elegant",
+      "tags": "real estate apartment home rentals hotel booking",
+      "theme": "home",
+      "brand": "Haven",
+      "accent": "#15554c",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "Haven",
+          "text": "Browse,Bookings,Concierge",
+          "action": ""
+        },
+        {
+          "kind": "cover",
+          "title": "Stay like a local.",
+          "text": "Find your place in a city loft or a mountain retreat.",
+          "action": "Book online",
+          "image": "house"
+        },
+        {
+          "kind": "booking",
+          "title": "Schedule a visit",
+          "text": "Choose a date",
+          "action": ""
+        },
+        {
+          "kind": "article",
+          "title": "Explore homes",
+          "text": "house,hill,office",
+          "action": ""
+        }
+      ],
+      "locale": "en"
+    },
+    {
+      "id": "PC-015",
+      "device": "PC",
+      "name": "Sylvan · Corporate",
+      "category": "Corporate",
+      "style": "Professional",
+      "tags": "enterprise group company B2B corporate architecture blue",
+      "theme": "group",
+      "brand": "Sylvan",
+      "accent": "#0a54af",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "Sylvan",
+          "text": "About,Divisions,News,Contact",
+          "action": ""
+        },
+        {
+          "kind": "cover",
+          "title": "Connected cities.",
+          "text": "Sustainable spaces for the cities of tomorrow.",
+          "action": "Our work",
+          "image": "city"
+        },
+        {
+          "kind": "features",
+          "title": "What we do",
+          "text": "Urban planning,Infrastructure,Operations",
+          "action": ""
+        },
+        {
+          "kind": "contact",
+          "title": "Contact us",
+          "text": "Leave your email and we will be in touch.",
+          "action": ""
+        },
+        {
+          "kind": "footer",
+          "title": "Sylvan",
+          "text": "Building tomorrow",
+          "action": ""
+        }
+      ],
+      "locale": "en"
+    },
+    {
+      "id": "M-015",
+      "device": "M",
+      "name": "Sylvan · Corporate",
+      "category": "Corporate",
+      "style": "Professional",
+      "tags": "enterprise group company B2B corporate architecture blue",
+      "theme": "group",
+      "brand": "Sylvan",
+      "accent": "#0a54af",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "Sylvan",
+          "text": "About,Divisions,News,Contact",
+          "action": ""
+        },
+        {
+          "kind": "cover",
+          "title": "Connected cities.",
+          "text": "Sustainable spaces for the cities of tomorrow.",
+          "action": "Our work",
+          "image": "city"
+        },
+        {
+          "kind": "features",
+          "title": "What we do",
+          "text": "Urban planning,Infrastructure,Operations",
+          "action": ""
+        },
+        {
+          "kind": "contact",
+          "title": "Contact us",
+          "text": "Leave your email and we will be in touch.",
+          "action": ""
+        },
+        {
+          "kind": "footer",
+          "title": "Sylvan",
+          "text": "Building tomorrow",
+          "action": ""
+        }
+      ],
+      "locale": "en"
+    },
+    {
+      "id": "PC-016",
+      "device": "PC",
+      "name": "Pulse · Training",
+      "category": "Services",
+      "style": "High contrast",
+      "tags": "fitness booking coach training gym health",
+      "theme": "pulse",
+      "brand": "PULSE",
+      "accent": "#254b32",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "PULSE",
+          "text": "Camps,Classes,Book",
+          "action": ""
+        },
+        {
+          "kind": "cover",
+          "title": "MOVE STRONG.",
+          "text": "Make every move count.",
+          "action": "Book a trial",
+          "image": "gym"
+        },
+        {
+          "kind": "booking",
+          "title": "Schedule training",
+          "text": "Choose a date",
+          "action": ""
+        },
+        {
+          "kind": "plans",
+          "title": "Membership",
+          "text": "Trial,Monthly,Yearly",
+          "action": ""
+        }
+      ],
+      "locale": "en"
+    },
+    {
+      "id": "M-016",
+      "device": "M",
+      "name": "Pulse · Training",
+      "category": "Services",
+      "style": "High contrast",
+      "tags": "fitness booking coach training gym health",
+      "theme": "pulse",
+      "brand": "PULSE",
+      "accent": "#254b32",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "PULSE",
+          "text": "Camps,Classes,Book",
+          "action": ""
+        },
+        {
+          "kind": "cover",
+          "title": "MOVE STRONG.",
+          "text": "Make every move count.",
+          "action": "Book a trial",
+          "image": "gym"
+        },
+        {
+          "kind": "booking",
+          "title": "Schedule training",
+          "text": "Choose a date",
+          "action": ""
+        },
+        {
+          "kind": "plans",
+          "title": "Membership",
+          "text": "Trial,Monthly,Yearly",
+          "action": ""
+        }
+      ],
+      "locale": "en"
+    },
+    {
+      "id": "PC-017",
+      "device": "PC",
+      "name": "Link · Sign in",
+      "category": "Utility",
+      "style": "Simple",
+      "tags": "login sign in account auth form registration",
+      "theme": "link",
+      "brand": "Link",
+      "accent": "#385ff5",
+      "blocks": [
+        {
+          "kind": "login",
+          "title": "Welcome back",
+          "text": "Sign in to Link",
+          "action": "Sign in",
+          "image": "hill"
+        }
+      ],
+      "locale": "en"
+    },
+    {
+      "id": "M-017",
+      "device": "M",
+      "name": "Link · Sign in",
+      "category": "Utility",
+      "style": "Simple",
+      "tags": "login sign in account auth form registration",
+      "theme": "link",
+      "brand": "Link",
+      "accent": "#385ff5",
+      "blocks": [
+        {
+          "kind": "login",
+          "title": "Welcome back",
+          "text": "Sign in to Link",
+          "action": "Sign in",
+          "image": "hill"
+        }
+      ],
+      "locale": "en"
+    },
+    {
+      "id": "PC-018",
+      "device": "PC",
+      "name": "Echo · Developer API",
+      "category": "AI apps",
+      "style": "Technical",
+      "tags": "API model documentation subscription pricing AI developer",
+      "theme": "echo",
+      "brand": "Echo API",
+      "accent": "#181a23",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "Echo API",
+          "text": "Products,Docs,Pricing",
+          "action": ""
+        },
+        {
+          "kind": "plans",
+          "title": "From side projects to scale",
+          "text": "Developer,Pro,Enterprise",
+          "action": ""
+        },
+        {
+          "kind": "accordion",
+          "title": "Can I change plans?",
+          "text": "Change plans for the next billing cycle.",
+          "action": ""
+        },
+        {
+          "kind": "contact",
+          "title": "Request a trial",
+          "text": "Leave your email and we will be in touch.",
+          "action": ""
+        }
+      ],
+      "locale": "en"
+    },
+    {
+      "id": "M-018",
+      "device": "M",
+      "name": "Echo · Developer API",
+      "category": "AI apps",
+      "style": "Technical",
+      "tags": "API model documentation subscription pricing AI developer",
+      "theme": "echo",
+      "brand": "Echo API",
+      "accent": "#181a23",
+      "blocks": [
+        {
+          "kind": "nav",
+          "title": "Echo API",
+          "text": "Products,Docs,Pricing",
+          "action": ""
+        },
+        {
+          "kind": "plans",
+          "title": "From side projects to scale",
+          "text": "Developer,Pro,Enterprise",
+          "action": ""
+        },
+        {
+          "kind": "accordion",
+          "title": "Can I change plans?",
+          "text": "Change plans for the next billing cycle.",
+          "action": ""
+        },
+        {
+          "kind": "contact",
+          "title": "Request a trial",
+          "text": "Leave your email and we will be in touch.",
+          "action": ""
+        }
+      ],
+      "locale": "en"
+    },
+    {
+      "id": "PC-019",
+      "device": "PC",
+      "name": "Prism · BI analytics",
+      "category": "Analytics",
+      "style": "Dark tech",
+      "tags": "business intelligence analytics BI metrics reporting",
+      "theme": "prism",
+      "brand": "Prism",
+      "accent": "#63e6cd",
+      "blocks": [
+        {
+          "kind": "insight",
+          "title": "Business overview",
+          "text": "Revenue,Active users,Orders,Conversion",
+          "action": ""
+        }
+      ],
+      "locale": "en"
+    },
+    {
+      "id": "M-019",
+      "device": "M",
+      "name": "Prism · BI analytics",
+      "category": "Analytics",
+      "style": "Dark tech",
+      "tags": "business intelligence analytics BI metrics reporting",
+      "theme": "prism",
+      "brand": "Prism",
+      "accent": "#63e6cd",
+      "blocks": [
+        {
+          "kind": "insight",
+          "title": "Business overview",
+          "text": "Revenue,Active users,Orders,Conversion",
+          "action": ""
+        }
+      ],
+      "locale": "en"
+    },
+    {
+      "id": "PC-020",
+      "device": "PC",
+      "name": "Relay · CRM pipeline",
+      "category": "Admin",
+      "style": "Productivity",
+      "tags": "CRM customer sales pipeline leads",
+      "theme": "relay",
+      "brand": "Relay",
+      "accent": "#6449e6",
+      "blocks": [
+        {
+          "kind": "deals",
+          "title": "Sales pipeline",
+          "text": "Discovery,Proposal,Negotiation,Won",
+          "action": ""
+        }
+      ],
+      "locale": "en"
+    },
+    {
+      "id": "M-020",
+      "device": "M",
+      "name": "Relay · CRM pipeline",
+      "category": "Admin",
+      "style": "Productivity",
+      "tags": "CRM customer sales pipeline leads",
+      "theme": "relay",
+      "brand": "Relay",
+      "accent": "#6449e6",
+      "blocks": [
+        {
+          "kind": "deals",
+          "title": "Sales pipeline",
+          "text": "Discovery,Proposal,Negotiation,Won",
+          "action": ""
+        }
+      ],
+      "locale": "en"
+    },
+    {
+      "id": "PC-021",
+      "device": "PC",
+      "name": "Market · Marketplace",
+      "category": "Commerce",
+      "style": "Orange",
+      "tags": "B2B2C vendors wholesale online mall ecommerce marketplace",
+      "theme": "market",
+      "brand": "Market",
+      "accent": "#ea5525",
+      "blocks": [
+        {
+          "kind": "mall",
+          "title": "Good finds, together.",
+          "text": "Brands,Indie shops,Wholesale",
+          "action": ""
+        }
+      ],
+      "locale": "en"
+    },
+    {
+      "id": "M-021",
+      "device": "M",
+      "name": "Market · Marketplace",
+      "category": "Commerce",
+      "style": "Orange",
+      "tags": "B2B2C vendors wholesale online mall ecommerce marketplace",
+      "theme": "market",
+      "brand": "Market",
+      "accent": "#ea5525",
+      "blocks": [
+        {
+          "kind": "mall",
+          "title": "Good finds, together.",
+          "text": "Brands,Indie shops,Wholesale",
+          "action": ""
+        }
+      ],
+      "locale": "en"
+    },
+    {
+      "id": "PC-022",
+      "device": "PC",
+      "name": "Atlas · Admin panel",
+      "category": "Admin",
+      "style": "Clean blue",
+      "tags": "Vue Vben admin RBAC permissions roles users",
+      "theme": "atlas",
+      "brand": "Atlas",
+      "accent": "#2563eb",
+      "blocks": [
+        {
+          "kind": "console",
+          "title": "Users",
+          "text": "Admin,Editor,Guest",
+          "action": ""
+        }
+      ],
+      "locale": "en"
+    },
+    {
+      "id": "M-022",
+      "device": "M",
+      "name": "Atlas · Admin panel",
+      "category": "Admin",
+      "style": "Clean blue",
+      "tags": "Vue Vben admin RBAC permissions roles users",
+      "theme": "atlas",
+      "brand": "Atlas",
+      "accent": "#2563eb",
+      "blocks": [
+        {
+          "kind": "console",
+          "title": "Users",
+          "text": "Admin,Editor,Guest",
+          "action": ""
+        }
+      ],
+      "locale": "en"
+    },
+    {
+      "id": "PC-023",
+      "device": "PC",
+      "name": "Tide · Personal blog",
+      "category": "Portfolio",
+      "style": "Editorial",
+      "tags": "blog writing photography journal",
+      "theme": "tide",
+      "brand": "Tide",
+      "accent": "#145e59",
+      "blocks": [
+        {
+          "kind": "journal",
+          "title": "The lighthouse at the edge of the world",
+          "text": "A journal of wind and light on the Atlantic coast.",
+          "action": "Read more",
+          "image": "coast"
+        }
+      ],
+      "locale": "en"
+    },
+    {
+      "id": "M-023",
+      "device": "M",
+      "name": "Tide · Personal blog",
+      "category": "Portfolio",
+      "style": "Editorial",
+      "tags": "blog writing photography journal",
+      "theme": "tide",
+      "brand": "Tide",
+      "accent": "#145e59",
+      "blocks": [
+        {
+          "kind": "journal",
+          "title": "The lighthouse at the edge of the world",
+          "text": "A journal of wind and light on the Atlantic coast.",
+          "action": "Read more",
+          "image": "coast"
+        }
+      ],
+      "locale": "en"
+    }
+  ]
+}

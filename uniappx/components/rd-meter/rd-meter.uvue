@@ -1,0 +1,10 @@
+<template>
+  <view class="track"><view class="fill" :style="{width: Math.min(100,Math.max(0,value))+'%'}"></view></view>
+</template>
+<script setup lang="uts">
+defineProps<{value:number}>()
+</script>
+<style>
+.track{height:9px;background-color:#eeedff;border-radius:6px;overflow:hidden}
+.fill{height:9px;background-color:#6755ec;border-radius:6px}
+</style>

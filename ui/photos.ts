@@ -1,0 +1,30 @@
+export const images = [
+  'audio',
+  'coast',
+  'camera',
+  'speaker',
+  'latte',
+  'chair',
+  'lamp',
+  'sofa',
+  'cushion',
+  'lake',
+  'hill',
+  'city',
+  'team',
+  'office',
+  'trip',
+  'food',
+  'fashion',
+  'gym',
+  'coffee',
+  'laptop',
+  'night',
+  'house',
+  'shoe',
+  'road',
+  'forest',
+]
+export function photo(key = 'lake') {
+  return new URL(`./media/${images.includes(key) ? key : 'lake'}.webp`, import.meta.url).href
+}

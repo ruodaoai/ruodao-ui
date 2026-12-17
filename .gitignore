@@ -1,0 +1,15 @@
+node_modules/
+dist/
+lib/
+.smoke/
+*.log
+public/*.tgz
+public/AI.md
+public/registry.json
+public/llms.txt
+ruodaoUI-*.zip
+.env.local
+.env.*.local
+public/AI.en.md
+public/registry.en.json
+public/llms.en.txt

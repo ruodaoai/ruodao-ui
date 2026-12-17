@@ -1,0 +1,51 @@
+{
+  "name": "ruodao-ui",
+  "version": "0.2.0",
+  "type": "module",
+  "private": true,
+  "description": "ruodaoUI 可组合的双端界面、模板和 AI 选型清单",
+  "files": [
+    "lib",
+    "AI.md",
+    "registry.json",
+    "CREDITS.md",
+    "AI.en.md",
+    "registry.en.json"
+  ],
+  "exports": {
+    ".": {
+      "types": "./lib/index.d.ts",
+      "import": "./lib/index.js"
+    },
+    "./style.css": "./lib/style.css",
+    "./registry.json": "./registry.json",
+    "./registry.en.json": "./registry.en.json"
+  },
+  "scripts": {
+    "dev": "npm run lib && vite --host 127.0.0.1 --port 5183",
+    "lib": "tsc -p tsconfig.lib.json && node scripts/prepare.mjs",
+    "build": "npm run lib && tsc --noEmit && vite build",
+    "test": "npm run lib && node --test tests/*.test.mjs",
+    "preview": "vite preview --host 127.0.0.1 --port 5183",
+    "check:ui": "node tests/browser.mjs"
+  },
+  "peerDependencies": {
+    "react": ">=19",
+    "react-dom": ">=19"
+  },
+  "dependencies": {
+    "lucide-react": "^1.93.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "playwright-core": "^1.66.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8"
+  },
+  "browser": {
+    "./lib/photos.js": "./lib/photos.browser.js"
+  }
+}

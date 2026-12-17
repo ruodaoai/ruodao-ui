@@ -1,0 +1,14 @@
+<template>
+  <view class="line" @click="emit('change',!value)"><text class="label">{{ label }}</text><view class="toggle" :class="{'enabled':value}"><view class="dot"></view></view></view>
+</template>
+<script setup lang="uts">
+defineProps<{label:string,value:boolean}>()
+const emit=defineEmits(['change'])
+</script>
+<style>
+.line{flex-direction:row;align-items:center;justify-content:space-between;padding:14px 0}
+.label{font-size:15px;color:#292641;flex:1}
+.toggle{width:44px;height:26px;padding:3px;border-radius:16px;background-color:#c9cbd3}
+.enabled{align-items:flex-end;background-color:#6355e5}
+.dot{width:20px;height:20px;border-radius:12px;background-color:#ffffff}
+</style>

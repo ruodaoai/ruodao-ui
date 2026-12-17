@@ -1,0 +1,10 @@
+<template>
+  <view class="badge"><text class="label">{{ label }}</text></view>
+</template>
+<script setup lang="uts">
+defineProps<{label:string}>()
+</script>
+<style>
+.badge{background-color:#eeecff;border-radius:10px;padding:5px 9px;align-self:flex-start}
+.label{font-size:12px;color:#5646ce;font-weight:bold}
+</style>

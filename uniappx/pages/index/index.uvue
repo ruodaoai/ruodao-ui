@@ -1,0 +1,67 @@
+<template>
+  <view class="app">
+    <view class="bar"><text class="brand">ruodaoUI X</text><text class="lang" @click="en=!en">{{ en?'中文':'EN' }}</text></view>
+    <view class="tabs">
+      <text v-for="(tab,i) in tabs" :key="i" class="tab" :class="{'selected':active==i}" @click="active=i">{{ tab }}</text>
+    </view>
+    <scroll-view direction="vertical" class="scroll" :key="active">
+      <view class="screen" v-if="active==0">
+        <view class="promo"><view class="promoCopy"><text class="tag">ORA / 01</text><text class="headline">{{ en?'Play your way.':'听见好声音' }}</text><text class="caption">{{ en?'Spring collection':'春日好物精选' }}</text></view><image class="promoImg" src="/static/audio.jpg" mode="aspectFill"/></view>
+        <rd-section :title="en?'Picks':'今日推荐'" hint="X-001" />
+        <rd-product :title="en?'Headphones':'无线耳机'" src="/static/audio.jpg" :price="689" :value="a" @change="setA" />
+        <rd-product :title="en?'Camera':'微单相机'" src="/static/camera.jpg" :price="2399" :value="b" @change="setB" />
+        <rd-product :title="en?'Speaker':'蓝牙音箱'" src="/static/speaker.jpg" :price="329" :value="c" @change="setC" />
+        <rd-button :label="(en?'Cart':'购物车')+' · '+(a+b+c)+'　¥'+(a*689+b*2399+c*329)" @press="checkout" />
+      </view>
+      <view class="screen" v-if="active==1">
+        <rd-section :title="en?'Field notes':'旅行手记'" hint="X-002" />
+        <rd-article src="/static/coast.jpg" :title="en?'To the lighthouse':'沿着海岸线，走向那座灯塔'" hint="01   /   ATLANTIC" @read="post=post==1?0:1" />
+        <text class="excerpt" v-if="post==1">{{en?'The keeper described the sea by its sound. At dusk the light appeared across the water.':'守塔人说，听声音就能判断海面有多远。黄昏时，灯光扫过窗户，落在海面上。'}}</text>
+        <rd-article src="/static/lake.jpg" :title="en?'First light on the lake':'清晨，划向湖心'" hint="02   /   LAKES" @read="post=post==2?0:2" />
+        <text class="excerpt" v-if="post==2">{{en?'The first paddle stroke broke the mountain reflection.':'第一桨打碎了山的倒影，整个山谷似乎也动了起来。'}}</text>
+      </view>
+      <view class="screen" v-if="active==2">
+        <view class="focus"><text class="light">{{en?'Today’s progress':'今日习惯进度'}}</text><text class="score">{{ done }} / 3</text><rd-meter :value="done*100/3"/></view>
+        <rd-section :title="en?'Daily habits':'每日打卡'" hint="X-003"/>
+        <view class="card"><rd-switch :label="en?'Read for 20 minutes':'阅读 20 分钟'" :value="read" @change="read=!read"/><rd-switch :label="en?'Drink water':'喝水'" :value="water" @change="water=!water"/><rd-switch :label="en?'Go for a walk':'户外散步'" :value="walk" @change="walk=!walk"/></view>
+        <rd-button :label="en?'Reset':'重置进度'" @press="reset"/>
+      </view>
+      <view class="screen" v-if="active==3">
+        <rd-section :title="en?'Controls':'基础组件'" hint="X-004"/>
+        <view class="card"><rd-badge label="VAPOR"/><rd-switch :label="en?'Notifications':'提醒'" :value="enabled" @change="enabled=!enabled"/><rd-stepper :value="qty" @change="update"/><rd-section :title="en?'Progress':'进度'" :hint="qty+'%'"/><rd-meter :value="qty"/></view>
+        <rd-button :label="en?'Add 10':'增加 10'" @press="qty=Math.min(99,qty+10)"/>
+        <rd-section :title="en?'Cards':'卡片组件'" hint="02"/>
+        <rd-product :title="en?'Speaker':'蓝牙音箱'" src="/static/speaker.jpg" :price="329" :value="c" @change="setC" />
+        <rd-article src="/static/coast.jpg" title="Tide Journal" hint="OPEN" @read="active=1"/>
+      </view>
+    </scroll-view>
+  </view>
+</template>
+<script setup lang="uts">
+import {ref,computed} from 'vue'
+
+const en=ref(false),active=ref(0),a=ref(0),b=ref(0),c=ref(0),post=ref(0),qty=ref(46)
+const enabled=ref(true),read=ref(true),water=ref(false),walk=ref(false)
+const tabs=computed(()=>en.value?['Shop','Journal','Habits','UI Kit']:['商城','阅读','习惯','组件'])
+const done=computed(()=>(read.value?1:0)+(water.value?1:0)+(walk.value?1:0))
+onLoad((options)=>{
+  if(options['lang']=='en')en.value=true
+  if(options['demo']=='2')active.value=1
+  if(options['demo']=='3')active.value=2
+  if(options['demo']=='4')active.value=3
+})
+function setA(n:number){a.value=n}
+function setB(n:number){b.value=n}
+function setC(n:number){c.value=n}
+function update(n:number){qty.value=n}
+function reset(){read.value=false;water.value=false;walk.value=false}
+function checkout(){uni.showModal({title:en.value?'Demo cart':'演示购物车',content:'¥'+(a.value*689+b.value*2399+c.value*329)+(en.value?' · No payment':' · 不会扣款'),showCancel:false})}
+</script>
+<style>
+.app{flex:1;background-color:#f5f6fa;padding-top:var(--status-bar-height)}
+.bar{flex-direction:row;align-items:center;justify-content:space-between;padding:15px 18px;background-color:#ffffff}
+.brand{font-size:22px;color:#17182d;font-weight:bold}.lang{padding:6px 10px;font-size:13px;border-radius:9px;background-color:#efedff;color:#4b41c9}
+.tabs{background-color:#ffffff;flex-direction:row;padding:3px 10px 12px}.tab{flex:1;text-align:center;padding:10px 0;font-size:14px;color:#545c70}.selected{border-radius:11px;background-color:#edeaff;color:#5145de;font-weight:bold}
+.scroll{flex:1}.screen{padding:15px 15px 45px}.promo{background-color:#ffe6c6;flex-direction:row;border-radius:20px;overflow:hidden;align-items:center}.promoCopy{flex:1;padding-left:16px}.headline{font-size:23px;font-weight:bold;color:#54260c;margin:8px 0}.caption{font-size:13px;color:#734323}.tag{font-size:11px;letter-spacing:2px;color:#a44917}.promoImg{width:44%;height:158px}.excerpt{font-size:16px;line-height:26px;color:#3a4942;margin:0 10px 20px}.card{background-color:#ffffff;border-radius:16px;padding:16px;margin-bottom:16px}.focus{padding:26px;border-radius:20px;background-color:#242052}.score{font-size:48px;font-weight:bold;margin:12px 0;color:#ffffff}.light{color:#ded9ff;font-size:15px}
+</style>
+

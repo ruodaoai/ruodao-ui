@@ -1,0 +1,203 @@
+import { browser, base } from './launch.mjs'
+import assert from 'node:assert/strict'
+import { mkdir, readFile } from 'node:fs/promises'
+await mkdir('.smoke', { recursive: true })
+const errors = []
+const p = await browser.newPage({ locale: 'zh-CN', viewport: { width: 1440, height: 920 } })
+p.setDefaultTimeout(7000)
+p.on('console', (e) => {
+  if (e.type() === 'error') errors.push(e.text().slice(0, 150))
+})
+p.on('pageerror', (e) => errors.push(e.message))
+p.on('response', (r) => {
+  if (r.status() >= 400) errors.push(`${r.status()} ${r.url()}`)
+})
+const $ = (selector) => p.locator(selector)
+const go = async (route) => {
+  await p.goto(base + '#' + route)
+  await p.waitForSelector('#root>:first-child')
+}
+const shot = async (name) => {
+  await p.waitForTimeout(150)
+  await p.screenshot({ path: '.smoke/' + name + '.png' })
+}
+try {
+  await go('edit/PC-001')
+  await $('.edit-block').first().waitFor()
+  await shot('editor')
+  const count = await $('.edit-block').count()
+  await $('[data-add=button]').dragTo($('.edit-block').nth(1), { targetPosition: { x: 70, y: 42 } })
+  assert.equal(await $('.edit-block').count(), count + 1)
+  assert.equal(await $('.edit-block').nth(1).locator('..').getAttribute('data-kind'), 'button')
+  await $('.ed-right textarea').first().fill('专属按钮')
+  await $('.ed-layout select').first().selectOption('1')
+  assert.equal(await $('.edit-block').nth(1).locator('..').getAttribute('data-span'), '1')
+  await $('.edit-block')
+    .nth(1)
+    .dragTo($('.edit-block').first(), { targetPosition: { x: 100, y: 7 } })
+  assert.match(await $('.edit-block').first().innerText(), /专属按钮/)
+  await $('[title=删除区块]').click()
+  await $('[title=撤销]').click()
+  await p.reload()
+  await p.getByText('专属按钮', { exact: true }).first().waitFor()
+  await $('.ed-top .primary').click()
+  const download = p.waitForEvent('download')
+  await p.getByRole('button', { name: 'App.tsx' }).click()
+  const file = await download
+  await file.saveAs('.smoke/App.tsx')
+  assert.match(await readFile('.smoke/App.tsx', 'utf8'), /专属按钮/)
+  await p.keyboard.press('Escape')
+  await $('.devices button').last().click()
+  await shot('canvas')
+  await $('.ed-top .ui-btn').first().click()
+  await p.waitForSelector('dialog .fullview.mobile')
+  await p.keyboard.press('Escape')
+  console.log('editor: insert, reorder, delete, undo, persist, TSX, mobile preview OK')
+  await go('components')
+  await $('.component-tile').first().waitFor()
+  assert.equal(await $('.component-tile').count(), 14)
+  await p.getByRole('switch').click()
+  assert.equal(await p.getByRole('switch').isChecked(), false)
+  await p.getByRole('button', { name: /页面区块/ }).click()
+  await $('.mini-demo').first().waitFor()
+  assert.equal(await $('.mini-demo').count(), 25)
+  assert.equal(
+    await $('.mini-demo .rd').evaluateAll((nodes) =>
+      nodes.every((el) => el.getBoundingClientRect().width > 300),
+    ),
+    true,
+  )
+  await $('.mini-demo > button').first().click()
+  await $('dialog[open]').waitFor()
+  await p.keyboard.press('Escape')
+  await go('gallery')
+  await $('.tile').first().waitFor()
+  assert.equal(await $('.tile').count(), 23)
+  await shot('desktop')
+  await $('.tile .like').first().click()
+  await $('.saved').click()
+  await p.waitForURL('**/#saved')
+  await p.waitForFunction(() => document.querySelectorAll('.tile').length === 1)
+  await go('gallery')
+  await $('.match').click()
+  await $('dialog textarea').fill('咖啡点单小程序')
+  assert.match(await $('dialog .suggestion').first().innerText(), /M-008/)
+  await p.keyboard.press('Escape')
+  await $('.searchbox input').fill('PC-002')
+  await $('.preview-img').first().click()
+  await $('dialog .rd-data h2 button').click()
+  assert.match(await $('dialog .rd-data h2').innerText(), /本季度/)
+  await $('dialog .devices button').last().click()
+  await p.waitForURL('**/#preview/M-002')
+  await p.keyboard.press('Escape')
+  await go('docs')
+  await $('.doc').waitFor()
+  assert.equal(await $('.directory a').count(), 46)
+  for (const href of await $('.doc a[download]').evaluateAll((as) => as.map((a) => a.href))) {
+    const res = await p.request.get(href)
+    assert.ok(res.ok())
+    assert.ok((await res.body()).length > 1000)
+  }
+  console.log(
+    'gallery: 14 controls, 25 blocks, favorites, search, matching, preview, docs and downloads OK',
+  )
+  for (const [width, height] of [
+    [1440, 900],
+    [390, 844],
+  ]) {
+    await p.setViewportSize({ width, height })
+    await go('gallery')
+    await $('.tile').first().waitFor()
+    await p.reload()
+    await $('.tile').first().waitFor()
+    await p.waitForLoadState('networkidle')
+    assert.equal(await p.evaluate(() => document.body.scrollWidth), width)
+    if (width === 390) await shot('phone')
+    for (const id of Array.from(
+      { length: 23 },
+      (_, i) => (width > 650 ? 'PC' : 'M') + '-' + String(i + 1).padStart(3, '0'),
+    )) {
+      await go('preview/' + id)
+      await p.waitForFunction(
+        (id) => document.querySelector('dialog .modal-title')?.textContent.includes(id),
+        id,
+      )
+      const report = await $('dialog .fullview .rd').evaluate(async (el) => {
+        const imgs = Array.from(el.querySelectorAll('img'))
+        await Promise.all(imgs.map((img) => img.decode()))
+        return { overflow: el.scrollWidth - el.clientWidth, blank: imgs.some((i) => i.naturalWidth === 0) }
+      })
+      assert.ok(report.overflow <= 2 && !report.blank, id + ' ' + JSON.stringify(report))
+    }
+    await p.keyboard.press('Escape')
+  }
+  await go('edit/blank')
+  await p.locator('.ed-center .ed-tabs button').first().click()
+  await $('[data-add=button]').click()
+  await $('.edit-block').first().click()
+  await $('.ed-right textarea').first().fill('移动端按钮')
+  await shot('mobile-editor')
+  assert.equal(await p.evaluate(() => document.body.scrollWidth), 390)
+  console.log('all 46 previews: images, width, phone editing OK')
+  await p.setViewportSize({ width: 1440, height: 920 })
+  await go('gallery')
+  await $('.language').click()
+  await p.waitForFunction(() => document.documentElement.lang === 'en')
+  await p.reload()
+  await p.getByRole('heading', { name: 'Templates', exact: true }).waitFor()
+  await $('.sort select').selectOption({ label: 'Newest' })
+  assert.match(await $('.tile-info h2').first().innerText(), /Tide/)
+  await $('.searchbox input').fill('marketplace')
+  assert.equal(await $('.tile').count(), 1)
+  await go('preview/PC-019')
+  await $('dialog .insight').waitFor()
+  const before = await $('dialog .biz-metrics strong').first().innerText()
+  await $('dialog .insight .rd-tabs button').first().click()
+  assert.notEqual(before, await $('dialog .biz-metrics strong').first().innerText())
+  await go('preview/PC-020')
+  await $('dialog .deals .rd-btn').click()
+  await $('dialog .deals form input').fill('Acme')
+  await $('dialog .deals form button').click()
+  await $('dialog .deals select[aria-label=Acme]').selectOption('2')
+  assert.match(await $('dialog .biz-pipe section').nth(2).innerText(), /Acme/)
+  await go('preview/PC-021')
+  await $('dialog .biz-catalog button').first().click()
+  await $('dialog .biz-catalog button').nth(2).click()
+  await $('dialog .mall header button').click()
+  assert.match(await $('dialog .bag').innerText(), /1018/)
+  await go('preview/PC-022')
+  await $('dialog .biz-user select').first().selectOption('1')
+  await $('dialog .biz-user input').first().click()
+  await $('dialog .console nav button').last().click()
+  assert.match(await $('dialog .console .rd-card').innerText(), /4 \/ 6/)
+  await go('preview/PC-023')
+  await $('dialog .post button').click()
+  assert.match(await $('dialog .post').innerText(), /keeper/)
+  await p.keyboard.press('Escape')
+  await go('uni')
+  const frame = p.frameLocator('.ux-device iframe')
+  await frame.getByText('Headphones').waitFor()
+  await frame.getByText('＋', { exact: true }).first().click()
+  await frame.getByText(/689/).last().waitFor()
+  assert.match(await frame.locator('body').innerText(), /Cart · 1/)
+  await $('.ux-grid a').nth(1).click()
+  await frame.getByText('To the lighthouse').click()
+  await frame.getByText(/keeper/).waitFor()
+  await $('.ux-grid a').nth(2).click()
+  await frame.getByText('Drink water').click()
+  await frame.getByText(/2 \/ 3/).waitFor()
+  await $('.ux-grid a').nth(3).click()
+  await frame.getByText('Add 10').click()
+  await frame.getByText('56%').waitFor()
+  await p.setViewportSize({ width: 390, height: 844 })
+  await shot('x-mobile')
+  assert.equal(await p.evaluate(() => document.body.scrollWidth), 390)
+  await $('.language').click()
+  await p.waitForFunction(() => document.documentElement.lang === 'zh-CN')
+  await shot('zone-cn')
+  console.log('English, BI, CRM, multi-store, admin, blog and all X examples OK')
+
+  assert.deepEqual(errors, [])
+} finally {
+  await browser.close()
+}

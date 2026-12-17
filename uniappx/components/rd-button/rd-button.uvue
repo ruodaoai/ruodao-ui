@@ -1,0 +1,11 @@
+<template>
+  <view class="button" @click="emit('press')"><text class="label">{{ label }}</text></view>
+</template>
+<script setup lang="uts">
+defineProps<{label:string}>()
+const emit = defineEmits(['press'])
+</script>
+<style>
+.button{background-color:#514ddd;padding:13px 18px;border-radius:14px;align-items:center}
+.label{color:#ffffff;font-weight:bold;font-size:15px}
+</style>
